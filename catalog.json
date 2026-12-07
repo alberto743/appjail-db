@@ -2,7 +2,7 @@
  "format": "appjail-catalog",
  "version": 1,
  "origin": "https://github.com/ivan-hc/AM + https://appimage.github.io",
- "revision": "AM 515ad8055a8412bd6753d3e3bc007f3565dc854b; AppImageHub sha256:60b42298d61e",
+ "revision": "AM cadb5a50f7e032d886646edc3877e6b1e7fb3022; AppImageHub sha256:c0bdfbf5797f",
  "apps": [
   {
    "name": "007-nightfire-remastered",
@@ -88,6 +88,11 @@
    "name": "2ship2harkinian",
    "description": "Unofficial. 2ship2harkinian. A PC port of The Legend of Zelda: Majora's Mask based on a…",
    "source": "github:pkgforge-dev/2ship2harkinian-appimage-enhanced"
+  },
+  {
+   "name": "3DNewWorld",
+   "description": "Metroid Prime Remastered, recompiled (bring your own game files)",
+   "source": "github:gminustwo/3dnew-world"
   },
   {
    "name": "3Engine",
@@ -233,6 +238,10 @@
    "source": "github:nrwl/angular-console"
   },
   {
+   "name": "Anker_Launcher",
+   "source": "github:zororver/anker-launcher"
+  },
+  {
    "name": "Antigravity_Manager",
    "description": "Antigravity Manager - Electron App",
    "source": "github:Draculabo/AntigravityManager"
@@ -302,6 +311,10 @@
    "source": "github:Runa-Asahi/AutoCheckin_Engineering"
   },
   {
+   "name": "AutoPosterAI",
+   "source": "github:autoposterai/desktop"
+  },
+  {
    "name": "Autopsy",
    "description": "Digital Forensics Platform",
    "source": "github:jeiks/Autopsy-AppImage"
@@ -350,9 +363,19 @@
    "source": "github:agata/dl.biscuit"
   },
   {
+   "name": "BitChord-X",
+   "description": "Aesthetic YouTube Music client",
+   "source": "github:AnGorRoc/BitChord-X"
+  },
+  {
    "name": "Bitchord_Desktop_Revived",
    "description": "Aesthetic YouTube Music client",
    "source": "github:LoserDenji/Bitchord-Desktop-Revived"
+  },
+  {
+   "name": "Bittorium_Wallet",
+   "description": "Bittorium wallet",
+   "source": "github:mtl1979/bittorium-gui"
   },
   {
    "name": "Bitwarden_Connector",
@@ -433,6 +456,11 @@
    "note": "resolve manually: https://api.ctf.mom/launcher/artifacts/a2e409f70d37602db0c27dd44669eac7eabf3b990d91cf3b34fb8033aa18…"
   },
   {
+   "name": "CVEDeck",
+   "description": "Every public vulnerability, exploit and patch in one offline library, for CTF players and…",
+   "source": "github:HACKER2025998/cvedeck"
+  },
+  {
    "name": "Cabal_Desktop_Mini",
    "description": "a minimal Cabal p2p offline-first desktop application",
    "source": "github:nikolaiwarner/cabal-desktop-mini"
@@ -498,6 +526,11 @@
    "source": "github:thestr4ng3r/chiaki"
   },
   {
+   "name": "Chocolate_Stunts",
+   "description": "<p>Chocolate Stunts is a modern port of Stunts 1.1, the 1991 racing game.       Drive custom cars…",
+   "source": "github:CommonLoon102/restunts-bb11"
+  },
+  {
    "name": "ChordVox",
    "description": "A desktop dictation application using whisper.cpp for speech-to-text transcription",
    "source": "github:GravityPoet/ChordVox"
@@ -553,6 +586,11 @@
    "source": "github:akitaonrails/rea-colin-mcrae-2005"
   },
   {
+   "name": "Conflux_Studio",
+   "description": "Graphic IDE for Conflux smart contract development",
+   "source": "github:ObsidianLabs/ConfluxStudio"
+  },
+  {
    "name": "Consilium",
    "description": "A multi-provider AI harness for local and optional cloud models",
    "source": "github:flintglade/consilium"
@@ -591,6 +629,16 @@
    "name": "DDClock",
    "description": "Ungly anaclock by Nguyen Hong Dang",
    "source": "github:dangnh0611/anaclock_qt"
+  },
+  {
+   "name": "DM32_Web_CPS_Flasher",
+   "description": "Offline codeplug editor for the DM-32UV (Open25-DM32): edit channels, zones and contacts, CSV and…",
+   "source": "github:donttellmeimcute/dm32-web-cps-flasher"
+  },
+  {
+   "name": "Daphne",
+   "description": "Electron shell: window management, projector display, file save",
+   "source": "github:stuart78/daphne"
   },
   {
    "name": "Data_Plotter",
@@ -653,6 +701,10 @@
    "source": "github:ARahim3/DigUp"
   },
   {
+   "name": "Digisensus_Recorder",
+   "source": "github:Digisensus/digisensus-recorder-linux"
+  },
+  {
    "name": "Digitales_Klassenzimmer",
    "description": "HOPP Foundation - Digitales Klassenzimmer",
    "source": "github:HoppFoundation/jitsi-meet-electron"
@@ -683,11 +735,6 @@
    "source": "github:DonutsDelivery/task-manager-linux"
   },
   {
-   "name": "Donut_Browser",
-   "description": "<p>Donut Browser manages any number of isolated browser profiles. Each profile       keeps its own…",
-   "source": "github:donutbrowser/donutbrowser"
-  },
-  {
    "name": "DotMorph",
    "description": "<p>DotMorph is a file converter for Linux with an animated radial menu. Select files, open…",
    "source": "github:kareem2099/DotMorph"
@@ -708,6 +755,11 @@
    "source": "github:improbable-eng/Dragoman"
   },
   {
+   "name": "Dript",
+   "description": "<p>DRIP&apos;T downloads audio from a link and saves one local file. Paste a link from YouTube…",
+   "source": "github:DOCKPORT/dript"
+  },
+  {
    "name": "DuoDesk",
    "description": "DuoDesk for Linux: share mouse, keyboard, clipboard, files, sound and screens with a Mac, a PC or…",
    "note": "resolve manually: https://getduodesk.vercel.app/api/download?os=linux"
@@ -716,6 +768,11 @@
    "name": "Dusty",
    "description": "<p>Dusty prepares and runs the machining of your parts on a CNC router, from the first line to the…",
    "source": "github:beber666/dusty-releases"
+  },
+  {
+   "name": "EPL-Viz",
+   "description": "An Application for visualising Ethernet POWERLINK network traffic",
+   "source": "github:epl-viz/EPL-Viz"
   },
   {
    "name": "Eaon_Desktop",
@@ -748,6 +805,11 @@
    "source": "github:pdmiguel90-droid/elements-extract"
   },
   {
+   "name": "Elevenpoint",
+   "description": "Elevenpoint desktop app",
+   "source": "github:portseif/elevenpoint-releases"
+  },
+  {
    "name": "Emberr",
    "description": "Open-source, offline-first notes and daily reminders",
    "source": "github:emberr-app/Emberr"
@@ -775,6 +837,15 @@
   {
    "name": "Euphony",
    "source": "github:MohammedNihadv/Euphony"
+  },
+  {
+   "name": "ExoShelf",
+   "description": "<p>ExoShelf is a local-first ebook library and reader for Linux. Point it       at a folder of…",
+   "source": "github:tuunanet/exoshelf"
+  },
+  {
+   "name": "FLAC_Verifier",
+   "source": "github:FraysKosher/flac-verifier"
   },
   {
    "name": "FM-1_Emulator",
@@ -877,6 +948,11 @@
    "source": "github:FreeCAD/FreeCAD"
   },
   {
+   "name": "FreeDPI",
+   "description": "One-click DPI bypass",
+   "source": "github:hasanerman/FreeDPI"
+  },
+  {
    "name": "FreeDV_GUI",
    "source": "github:freedv/freedv-gui"
   },
@@ -939,6 +1015,11 @@
    "source": "github:iput-object/GitSwitch"
   },
   {
+   "name": "Git_City",
+   "description": "Watch your git repository come alive as a 3D city",
+   "source": "github:maximalcode/git-city"
+  },
+  {
    "name": "Gitteraqt",
    "description": "Native gitter client in QML/Qt",
    "source": "github:eklavya/Gitteraqt"
@@ -962,10 +1043,6 @@
    "name": "GoTodo",
    "description": "A simple command-line Todo List application written in Go",
    "source": "github:callmekriztal/Go_Todo"
-  },
-  {
-   "name": "Godmode_Bot",
-   "source": "github:codextde/godmode-bot"
   },
   {
    "name": "Godot_Hub",
@@ -1001,6 +1078,10 @@
    "name": "Hariona_Launcher",
    "description": "Launcher pour Hariona ..",
    "source": "github:hariona-dev/harionalauncher"
+  },
+  {
+   "name": "Hexagon_Call",
+   "source": "github:JMoratelli/HexagonCall"
   },
   {
    "name": "HikariSub",
@@ -1080,6 +1161,11 @@
    "name": "Jacksum",
    "description": "<p>Jacksum is a powerful hash tool. Calculate hashes, verify data integrity, find files by their…",
    "source": "github:jonelo/jacksum"
+  },
+  {
+   "name": "JamLoom",
+   "description": "<p>JamLoom is a native accompaniment workbench for practicing chord progressions.       Choose a…",
+   "source": "github:hannes-wan/jamloom-official"
   },
   {
    "name": "JayJay",
@@ -1270,6 +1356,11 @@
    "source": "github:hmidani-abdelilah/Media_Downloader"
   },
   {
+   "name": "Meeting_Transcriber",
+   "description": "AvaNevis private meeting recorder and local AI transcriber",
+   "source": "github:AmirArshad/meeting-transcriber"
+  },
+  {
    "name": "MegaBasterd",
    "source": "github:tonikelope/megabasterd"
   },
@@ -1349,6 +1440,11 @@
    "source": "github:shpala/MooerLooperManager"
   },
   {
+   "name": "MosaicSaver",
+   "description": "<p>Mosaic Saver shows one of your photos, then zooms into it endlessly. The photo becomes…",
+   "source": "github:TerreFroide/mosaicsaver"
+  },
+  {
    "name": "MovieCat",
    "description": "Browse your movie and TV files with posters, ratings and summaries",
    "source": "github:FredrikBorgstrom/moviecat"
@@ -1403,7 +1499,7 @@
   },
   {
    "name": "Network_Monitor",
-   "description": "Per-application network monitor with blocking",
+   "description": "Netlink-based per-application network monitor with usage and blocking",
    "source": "github:AsemShahen/NetworkMonitor"
   },
   {
@@ -1457,6 +1553,11 @@
    "source": "github:misswell/octo-shrink"
   },
   {
+   "name": "Off_Grid_AI_Desktop",
+   "description": "Off Grid AI — a private, local-first AI that runs open models (text, vision, image, voice)…",
+   "source": "github:off-grid-ai/OGAD"
+  },
+  {
    "name": "Omatrack",
    "description": "Cross-format motorsport telemetry analysis",
    "source": "github:tobi/omatrack"
@@ -1496,9 +1597,19 @@
    "source": "github:cyenite/OpenTerm5"
   },
   {
+   "name": "OpenWick",
+   "description": "OpenWick: a private, local trading terminal.",
+   "source": "github:openwickhq/OpenWick"
+  },
+  {
    "name": "Open_Download_Manager",
    "description": "<p>Open Download Manager is a native GTK4 download manager for Linux.     Manage file transfers…",
    "source": "github:getodm/open-download-manager"
+  },
+  {
+   "name": "Open_Game_Master",
+   "description": "Desktop client for Open Game Master: connect to any server, or play fully offline",
+   "source": "github:Lebbitheplow/open-game-master-client"
   },
   {
    "name": "Open_Media_Converter",
@@ -1607,6 +1718,11 @@
    "source": "github:HACKERALERT/Picocrypt"
   },
   {
+   "name": "Picondo",
+   "description": "<p>Picondo is a modern ham radio logging application designed for amateur radio operators…",
+   "note": "resolve manually: https://www.connectina.co.uk/picondo/downloads/Picondo-latest-x86_64.AppImage"
+  },
+  {
    "name": "Piko",
    "description": "Third-party PikPak client for browsing, streaming and transferring files",
    "source": "github:NihilDigit/piko"
@@ -1682,9 +1798,19 @@
    "source": "github:xt0n1-t3ch/Pulse-Analytics"
   },
   {
+   "name": "PulseOffice",
+   "description": "Documents, spreadsheets and presentations",
+   "source": "github:pulseoffice/pulseoffice"
+  },
+  {
    "name": "Puzzle_Moppet",
    "description": "<p>A challenging 3D puzzle game where you must guide the Moppet through the       vast and eternal…",
    "source": "github:karjonas/Puzzle-Moppet"
+  },
+  {
+   "name": "QBNex",
+   "description": "<p>QBNex is a modern QBasic compiler built to keep the QuickBASIC and QBasic spirit alive…",
+   "source": "github:thirawat27/QBNex"
   },
   {
    "name": "QCalc",
@@ -1876,6 +2002,11 @@
    "source": "github:codeforscience/sciencefair"
   },
   {
+   "name": "Seqora",
+   "description": "A local-first database desktop workbench",
+   "note": "resolve manually: https://releases.seqora.dev/latest/linux/appimage"
+  },
+  {
    "name": "SerialPort_Assistant",
    "description": "SerialPort Assistant",
    "source": "github:KangLin/SerialPortAssistant"
@@ -1928,6 +2059,11 @@
    "name": "SilentDragonLite",
    "description": "Lightclient UI wallet for Hush",
    "source": "github:MyHush/SilentDragonLite"
+  },
+  {
+   "name": "SilexNib",
+   "description": "<p>Silex (SilexNib) is a 100% pure-native, offline-first personal knowledge base,       e-book…",
+   "source": "github:keithxc/silexnib"
   },
   {
    "name": "Silo",
@@ -2041,9 +2177,19 @@
    "source": "github:coco-research/storydeck"
   },
   {
+   "name": "Story_Loom",
+   "description": "<p>Write scripts in Fountain or Final Draft XML, assign 12 distinct local voices across…",
+   "source": "github:hannes-wan/story-loom-official"
+  },
+  {
    "name": "StreamVault",
    "description": "The StreamVault app — browse, stream, keep your list and continue watching, download for offline…",
    "source": "github:BurhanRajkot/StreamVault"
+  },
+  {
+   "name": "Strength_Coach_for_Garmin",
+   "description": "<p>Plug in your Garmin watch and your activities are imported, analyzed and turned into your next…",
+   "source": "github:Emiliopg91/strength-coach-for-garmin"
   },
   {
    "name": "SubnetDesk",
@@ -2079,6 +2225,16 @@
    "source": "github:sourcebox/sysex-drop"
   },
   {
+   "name": "SystemTrayMenu",
+   "description": "<p>SystemTrayMenu shows a folder and its subfolders as a menu from the system tray. Open files…",
+   "note": "resolve manually: https://hofknecht.eu/systemtraymenu/latest/SystemTrayMenu-linux-x64.AppImage?ref=appimagehub"
+  },
+  {
+   "name": "TagRex",
+   "description": "Cross-platform audio tag editor",
+   "source": "github:tagrex/tagrex"
+  },
+  {
    "name": "Tag_Editor",
    "description": "<p>A tag editor with Qt GUI and command-line interface.</p> <p>Supports:</p> <ul>…",
    "note": "resolve manually: https://download.opensuse.org/repositories/home:/mkittler:/appimage/AppImage/tageditor-latest-x86_6…"
@@ -2102,6 +2258,11 @@
    "name": "TermTube",
    "description": "<p>TermTube plays YouTube Music from the terminal using about 50 MB of RAM: Home feed,     search…",
    "source": "github:javierlongoriaroche/termtube"
+  },
+  {
+   "name": "Terndesk",
+   "description": "A fast, keyboard-first, local-first email client",
+   "source": "github:terndesk/tern-releases"
   },
   {
    "name": "Terrascope",
@@ -2186,6 +2347,16 @@
    "source": "github:radiium/turntable"
   },
   {
+   "name": "Tuvora",
+   "description": "Tuvora IPTV and media player",
+   "source": "github:paradox-kush/TuvoraDesktop"
+  },
+  {
+   "name": "TuxEnc",
+   "description": "<p>TuxEnc is a personal project. When I moved from Windows to Linux for good, I missed being able…",
+   "source": "github:Mortinner/TuxEnc"
+  },
+  {
    "name": "UnofficialCrusaderPatch",
    "source": "github:UnofficialCrusaderPatch/UnofficialCrusaderPatch"
   },
@@ -2250,6 +2421,11 @@
    "source": "github:MarkSPowell/VioLens"
   },
   {
+   "name": "Vivi_Music_DE",
+   "description": "Expressive YouTube Music client for desktop",
+   "source": "github:PiBOH/vivi-music-de"
+  },
+  {
    "name": "Voca",
    "description": "Seamless voice dictation system for Linux",
    "source": "github:VocaHQ/vocalinux"
@@ -2284,6 +2460,11 @@
    "note": "resolve manually: https://download.opensuse.org/repositories/home:/hawkeye116477:/waterfox/AppImage/waterfox-g-latest…"
   },
   {
+   "name": "Wazzup",
+   "description": "Chat on WhatsApp from your GNOME desktop",
+   "source": "github:balthier82/wazzup"
+  },
+  {
    "name": "WebCatalog",
    "description": "Turn websites into desktop apps",
    "note": "resolve manually: https://trpc.webcatalog.io/api/download?appId=webcatalog&platform=linux&packageFormat=appimage&arch…"
@@ -2307,6 +2488,11 @@
    "name": "Wireboi",
    "description": "Wireworld simulator",
    "source": "github:RainingComputers/Wireboi"
+  },
+  {
+   "name": "WitNote",
+   "description": "WitNote is a privacy-focused local note-taking app with built-in AI assistant",
+   "source": "github:hooosberg/WitNote"
   },
   {
    "name": "Wohnungsbot",
@@ -2368,6 +2554,11 @@
    "source": "github:Efeckc17/YoutubeGO"
   },
   {
+   "name": "YumeShelf",
+   "description": "YumeShelf Game Library Launcher",
+   "source": "github:loerei/YumeShelf"
+  },
+  {
    "name": "ZYRN_Workstation",
    "description": "Offline topographic maps, 3D terrain and team tools for the field",
    "note": "resolve manually: https://pois.zyrntopo.com/downloads/zyrngis-latest-linux-x86_64.AppImage"
@@ -2375,6 +2566,11 @@
   {
    "name": "Zap",
    "source": "github:srevinsaju/zap"
+  },
+  {
+   "name": "ZeroNet",
+   "description": "Performance, Speed, and Freedom in your hands.",
+   "source": "github:zeghostwriter/ZeroNet"
   },
   {
    "name": "Zomello",
@@ -3171,6 +3367,11 @@
    "source": "github:onlistteam/ai-manager"
   },
   {
+   "name": "ai-music-studio",
+   "description": "AI Music Studio - free, open-source music studio with local AI song and loop generation",
+   "source": "github:pierrecinema/ai-music-studio"
+  },
+  {
    "name": "ai-opensubtitles-desktop-client",
    "description": "Cross-platform desktop client for AI.Opensubtitles.com",
    "source": "github:iceman1010/ai-opensubtitles-desktop-client"
@@ -3254,6 +3455,11 @@
    "name": "aic-audio-intelligence-companion",
    "description": "AIC (Audio Intelligence Companion) is a local music assistant that works 100% offline. It analyzes…",
    "source": "github:flex1-tech/aic-audio-intelligence-companion"
+  },
+  {
+   "name": "aichat-ui",
+   "description": "After binding a token, you can chat, voice chat, share screen, run Agent, and use it smoothly like…",
+   "source": "github:jhcwcolin/aichat-ui"
   },
   {
    "name": "aicoder",
@@ -3422,8 +3628,8 @@
   },
   {
    "name": "airshow",
-   "description": "Free, open-source, cross-platform screen mirroring receiver — AirPlay, Google Cast, Miracast, DLNA..",
-   "source": "github:zitlem/airshow"
+   "description": "Receive screen mirroring via AirPlay, Google Cast, Miracast and DLNA",
+   "source": "github:zitlem/AirShow"
   },
   {
    "name": "airspaces",
@@ -3569,6 +3775,11 @@
    "name": "alice",
    "description": "Alice is a voice-first desktop AI assistant application built with Vue.js, Vite, and Electron…",
    "source": "github:pmbstyle/alice"
+  },
+  {
+   "name": "alicehub",
+   "description": "Native AliceSoft System 1-4 game launcher",
+   "source": "github:TomorrowX6/AliceHub"
   },
   {
    "name": "alien-rpg",
@@ -3764,6 +3975,11 @@
    "name": "amdgpu_top",
    "description": "Tool to display AMDGPU usage.",
    "source": "github:Umio-Yasuno/amdgpu_top"
+  },
+  {
+   "name": "americaslauncher",
+   "description": "Install, build and launch the community runners",
+   "source": "github:isaac-btw/AmericasLauncher-linux"
   },
   {
    "name": "amethyst",
@@ -4024,16 +4240,6 @@
    "name": "anixapp",
    "description": "Fast AnixApp client for watching anime, based on the Anixart API. Anixart on PC.",
    "source": "github:maks1mio/anixapp"
-  },
-  {
-   "name": "ankama-launcher",
-   "description": "Ankama is an entertainment and digital creation group.",
-   "note": "resolve manually: https://ankama.com"
-  },
-  {
-   "name": "anker-launcher",
-   "description": "Anker Launcher.  A thrilling idle tower defense game with automated battles and endless growth…",
-   "source": "github:zororver/anker-launcher"
   },
   {
    "name": "anki",
@@ -4421,6 +4627,11 @@
    "source": "github:kefir500/apk-editor-studio"
   },
   {
+   "name": "apk-starter",
+   "description": "Run Android apps (APK) on the Linux desktop – Flatpak built on Android Translation Layer..",
+   "source": "github:jimbambuli/apk-starter"
+  },
+  {
    "name": "apkinfotool",
    "description": "Multi-platform APK information viewing and installation tool.",
    "source": "github:huanfeng/apkinfotool"
@@ -4671,6 +4882,11 @@
    "source": "github:perceo-ai/conductor-arch"
   },
   {
+   "name": "archimedes",
+   "description": "Turn rough ideas into shipped code with structured AI workflows — a native desktop workspace with…",
+   "source": "github:archimedes-codes/archimedes"
+  },
+  {
    "name": "archipel",
    "description": "Archipel Desktop App",
    "source": "github:arso-project/archipel"
@@ -4801,9 +5017,24 @@
    "source": "github:Jacob-Matthew-Cook/armGBA"
   },
   {
+   "name": "armn64",
+   "description": "Nintendo 64 emulator",
+   "source": "github:Armulation/magN64"
+  },
+  {
+   "name": "armpsx",
+   "description": "PlayStation emulator",
+   "source": "github:Armulation/magPSX"
+  },
+  {
    "name": "armsindex",
    "description": "Red team arsenal manager.",
    "source": "github:taielab/armsindex"
+  },
+  {
+   "name": "armsnes",
+   "description": "Super Nintendo, Satellaview, Sufami Turbo and Super Game Boy emulator",
+   "source": "github:Armulation/magSNES"
   },
   {
    "name": "arocrypt",
@@ -4814,6 +5045,26 @@
    "name": "arokiyam-app",
    "description": "Arokiyam is a desktop application designed to help users track their health and wellness. It…",
    "source": "github:anburocky3/arokiyam-app"
+  },
+  {
+   "name": "arqGBA",
+   "description": "Game Boy Advance, Game Boy, Game Boy Color and Mega Duck emulator",
+   "source": "github:Arqulation/arqGBA"
+  },
+  {
+   "name": "arqN64",
+   "description": "Nintendo 64 emulator",
+   "source": "github:Arqulation/arqN64"
+  },
+  {
+   "name": "arqPSX",
+   "description": "PlayStation emulator",
+   "source": "github:Arqulation/arqPSX"
+  },
+  {
+   "name": "arqSNES",
+   "description": "Super Nintendo, Satellaview, Sufami Turbo and Super Game Boy emulator",
+   "source": "github:Arqulation/arqSNES"
   },
   {
    "name": "arrowdl",
@@ -5127,7 +5378,7 @@
   },
   {
    "name": "asura",
-   "description": "AI-native terminal with workspaces and tools..",
+   "description": "Asura 0.1.114",
    "source": "github:terion-labs/asura"
   },
   {
@@ -5351,6 +5602,11 @@
    "source": "github:luumlabs/aula"
   },
   {
+   "name": "aula-control",
+   "description": "Unofficial companion app for AULA F75, F75 Pro and F87 keyboards: battery, lighting effects and…",
+   "source": "github:FaizAsta/Aula-F75-software"
+  },
+  {
    "name": "aula-f75-linux",
    "description": "Native Linux app for the AULA F75: per-key RGB, effects, audio sync, remapping, macros, profiles…",
    "source": "github:trenbolone1122/aula-f75-linux"
@@ -5559,11 +5815,6 @@
    "name": "aventuras",
    "description": "A frontend for LLM-based text adventure.",
    "source": "github:aventurasteam/aventuras"
-  },
-  {
-   "name": "avet",
-   "description": "AV1 encoding service written in Rust.",
-   "source": "github:ivenos/avet"
   },
   {
    "name": "aviateur",
@@ -5793,7 +6044,7 @@
   {
    "name": "bahnsparer",
    "description": "Bahnpreise, Fahrten und Zuverlässigkeit vergleichen",
-   "source": "github:maxritter/bahnsparer-releases"
+   "note": "resolve manually: AM maxritter/bahnsparer-releases; AppImageHub maxritter/bahnsparer"
   },
   {
    "name": "baijimangaviewer",
@@ -5814,6 +6065,11 @@
    "name": "bakasub",
    "description": "BakaSub - extract, AI-translate and merge MKV subtitles",
    "source": "github:lsilvatti/bakasub"
+  },
+  {
+   "name": "bakugan-battle-brawlers-ps3-recomp",
+   "description": "Native Windows x64 & Linux (AppImage, Proton) port of Bakugan: Battle Brawlers (PS3, BLES00758)…",
+   "source": "github:mauryln/bakugan-battle-brawlers-ps3-recomp"
   },
   {
    "name": "balancehub",
@@ -5869,6 +6125,11 @@
    "name": "banban",
    "description": "A productivity app inspired by GitHub Projects Kanban.",
    "source": "github:HubertK05/banban"
+  },
+  {
+   "name": "bandori-pet",
+   "description": "BandoriPet is an open source desktop pet project based on Live2D and PySide6. It supports 50+ BanG…",
+   "source": "github:helpmeeadice/bandori-pet-rev"
   },
   {
    "name": "bango",
@@ -5962,8 +6223,8 @@
   },
   {
    "name": "basecraft",
-   "description": "Desktop database application in the spirit of Microsoft Access, for Windows, macOS and Linux..",
-   "source": "github:gdsolutions-dev/basecraft"
+   "description": "Tables, queries, forms, reports and macros, in a single .basecraft file that is an ordinary SQLite…",
+   "source": "github:gdsolutions-dev/BaseCraft"
   },
   {
    "name": "based",
@@ -6006,6 +6267,11 @@
    "source": "github:pocketnetteam/pocketnet.gui"
   },
   {
+   "name": "bat-desktop",
+   "description": "Desktop API Client",
+   "source": "github:ka11den/bat"
+  },
+  {
    "name": "batch-explorer",
    "description": "A client tool to create/debug/monitor Azure Batch Apps.",
    "source": "github:Azure/BatchExplorer"
@@ -6029,6 +6295,11 @@
    "name": "battlefield-1943-reborn",
    "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer…",
    "source": "github:tekrantgaming/battlefield-1943-reborn"
+  },
+  {
+   "name": "battlefront-eternal",
+   "description": "Play Star Wars: Battlefront (2004) and Battlefront II (2005) on a modern open source engine…",
+   "source": "github:centrevilletech/battlefront-eternal"
   },
   {
    "name": "battleship",
@@ -6611,6 +6882,11 @@
    "source": "github:bl4ckh4nd/billme"
   },
   {
+   "name": "billow",
+   "description": "Simple and easy-to-use cross-platform Mihomo (Clash Meta) client: subscription management…",
+   "source": "github:sakullla/billow"
+  },
+  {
    "name": "billyfrontier",
    "description": "Pangea Software’s Billy Frontier for modern systems.",
    "source": "github:jorio/BillyFrontier"
@@ -6689,6 +6965,11 @@
    "name": "birdman64",
    "description": "A native port of Pilotwings 64",
    "source": "github:NoahVl/Birdman64"
+  },
+  {
+   "name": "birdnet-analyzer",
+   "description": "Identify bird sounds in audio recordings with BirdNET",
+   "source": "github:birdnet-team/BirdNET-Analyzer"
   },
   {
    "name": "birds-kitchen",
@@ -6777,8 +7058,8 @@
   },
   {
    "name": "blastcorps",
-   "description": "A Blast Corps decompilation/port..",
-   "source": "github:doridian/blastcorps"
+   "description": "A PC port of Blast Corps (needs your own ROM)",
+   "source": "github:Doridian/BlastCorps"
   },
   {
    "name": "blastem",
@@ -7151,7 +7432,7 @@
   },
   {
    "name": "booth",
-   "description": "Free, open-source text to speech for Windows. ZONOS3-Mini on your own NVIDIA GPU, with Claude…",
+   "description": "Local text to speech and voice cloning",
    "source": "github:stepupgaming/booth"
   },
   {
@@ -7560,11 +7841,6 @@
    "source": "github:skittleson/burst-superres"
   },
   {
-   "name": "bus-scope",
-   "description": "A free USB analyzer: Community Edition includes USBPcap/usbmon capture, packet and protocol…",
-   "source": "github:hannes-wan/bus-scope-official"
-  },
-  {
    "name": "busca-vagas",
    "description": "Busca Vagas — app desktop (Electron)",
    "source": "github:caducatrinck/busca-vagas"
@@ -7780,6 +8056,11 @@
    "source": "github:kanglin/calendar"
   },
   {
+   "name": "calibration-rs",
+   "description": "Vision sensors calibration library in RUST..",
+   "source": "github:VitalyVorobyev/calibration-rs"
+  },
+  {
    "name": "calibraw",
    "description": "Free, open-source Lightroom-style RAW editor for Linux, Android, Windows and macOS…",
    "source": "github:duecki1/calibraw"
@@ -7925,6 +8206,11 @@
    "source": "github:akshay-k-a-dev/cantio"
   },
   {
+   "name": "canto-widget",
+   "description": "Tarefas, notas e agenda cifradas no canto da tela",
+   "source": "github:juninmd/canto-widget"
+  },
+  {
    "name": "cantus-daw",
    "description": "Make music: record, arrange, mix and master",
    "source": "github:luis314159/cantus-daw"
@@ -8033,6 +8319,11 @@
    "name": "carcara-code",
    "description": "IDE minimalista para o Claude Code — cara de Lovable",
    "source": "github:Yg0rAndrade/carcara-code"
+  },
+  {
+   "name": "cardloader",
+   "description": "Scan and analyse collectible cards with Ximilar",
+   "source": "github:Ximilar-com/cardloader"
   },
   {
    "name": "cardmirror",
@@ -8163,6 +8454,11 @@
    "name": "castcut",
    "description": "Local AI character filmmaking with ComfyUI — create consistent characters, scenes, images, and…",
    "source": "github:doodersrage/castcut"
+  },
+  {
+   "name": "castdeck-local",
+   "description": "Local-first, open-source live streaming studio and StreamYard alternative: browser guests…",
+   "source": "github:aloproducao2/castdeck-local"
   },
   {
    "name": "casterr",
@@ -8560,6 +8856,11 @@
    "source": "github:chainx-org/chainx-signer"
   },
   {
+   "name": "champ",
+   "description": "CHAMP - Caddy + HTTP(S) + Adminer + MySQL + PHP",
+   "source": "github:thirawat27/CHAMP"
+  },
+  {
    "name": "chandeskpro",
    "description": "A blazing-fast, privacy-focused desktop client for browsing 4chan with a premium dark UI and…",
    "source": "github:swadhinbiswas/chandeskpro"
@@ -8905,6 +9206,11 @@
    "source": "github:choscor/choscordb"
   },
   {
+   "name": "chromaforge",
+   "description": "Raw Photo Management, with the dream to replace Lghtroom Classic, C1, and more..",
+   "source": "github:emmertex/chromaforge"
+  },
+  {
    "name": "chrome-isolation",
    "description": "Isolated Docker-backed Chrome profiles for GNOME Linux",
    "source": "github:MuhammadUsamaMX/chrome-isolation"
@@ -9010,6 +9316,11 @@
    "source": "github:dexsper/cinebox"
   },
   {
+   "name": "cineflow",
+   "description": "CineFlow is a desktop film and television application that features natural language search, smart…",
+   "source": "github:incldue/cineflow"
+  },
+  {
    "name": "cinekive",
    "description": "Search and organize cinematic stills on your machine.",
    "source": "github:Gianluca-Improta/cinekive"
@@ -9033,6 +9344,11 @@
    "name": "cinny",
    "description": "Yet another matrix client for desktop.",
    "source": "github:cinnyapp/cinny-desktop"
+  },
+  {
+   "name": "ciphermoth",
+   "description": "A local-first password manager for macOS, Windows and Linux. One master password, no accounts, no…",
+   "source": "github:mr-grj/ciphermoth"
   },
   {
    "name": "ciphora",
@@ -9131,7 +9447,7 @@
   },
   {
    "name": "clamui",
-   "description": "ClamAV Desktop application (GUI).",
+   "description": "A graphical interface for ClamAV antivirus",
    "source": "github:linx-systems/clamui"
   },
   {
@@ -10035,6 +10351,11 @@
    "source": "github:codavidgarcia/codex-context-switch"
   },
   {
+   "name": "codex-gpui",
+   "description": "Codex Desktop in Rust: a native, fast, lightweight GPUI port of OpenAI Codex for macOS and Linux…",
+   "source": "github:i098/codex-gpui"
+  },
+  {
    "name": "codex-history-migrator",
    "description": "Lightweight Windows GUI tool for Codex local history migration and provider sync.",
    "source": "github:qiufengawa/codex-history-migrator"
@@ -10176,8 +10497,8 @@
   },
   {
    "name": "coldplate",
-   "description": "Independent Linux fan and pump control for compatible Aqua Computer hardware..",
-   "source": "github:sknowledge1/coldplate"
+   "description": "Fan and pump control for water-cooled computers",
+   "source": "github:sknowledge1/Coldplate"
   },
   {
    "name": "colima-ui",
@@ -10418,6 +10739,11 @@
    "name": "compositorlx",
    "description": "Native Linux port of Compositor — a layer-based raster image editor with masks, adjustments, and…",
    "source": "github:claudiujitea/compositorlx"
+  },
+  {
+   "name": "compress-io",
+   "description": "🚀 The Universal, Privacy-Focused Media Compressor. Built with Tauri & Rust, it automatically uses…",
+   "source": "github:akshatrawat095/compress-io"
   },
   {
    "name": "compresso",
@@ -10853,6 +11179,11 @@
    "name": "corv-gcs",
    "description": "CORV SYSTEMS Ground Control Station",
    "source": "github:Xarin94/Corv-GCS"
+  },
+  {
+   "name": "corvus",
+   "description": "Native desktop Signal client on top of corvus-cli, with encrypted local history..",
+   "source": "github:ada-h00k/corvus"
   },
   {
    "name": "corvusgcs",
@@ -11520,6 +11851,11 @@
    "source": "github:labsquare/CuteVariant-cpp"
   },
   {
+   "name": "cutlass",
+   "description": "A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with…",
+   "source": "github:1mrnewton/cutlass"
+  },
+  {
    "name": "cutout-app",
    "description": "Ecounter any bugs, technical problems or have some feedback for me? Feel free to join my discord…",
    "source": "github:gserect-gif/cutout-app"
@@ -11625,6 +11961,11 @@
    "source": "github:inowio/d2d"
   },
   {
+   "name": "d2decomped",
+   "description": "D2Decomp is a cross-platform, open-source reimplementation of the Diablo II: Lord of Destruction…",
+   "source": "github:psi29a/d2decomped"
+  },
+  {
    "name": "d2rloader",
    "description": "Cross-platform Diablo 2 Resurrected Loader written in Python/Qt.",
    "source": "github:sh4nks/d2rloader"
@@ -11641,8 +11982,8 @@
   },
   {
    "name": "dabblecad",
-   "description": "An offline, open-source alternative to Tinkercad for 3D design and 3D printing, plus laser…",
-   "source": "github:djmcnewgent/dabblecad"
+   "description": "One offline, open-source app for 3D design, laser projects, and depth maps. Tinkercad-style modeling",
+   "source": "github:DJMcNewgent/DabbleCAD"
   },
   {
    "name": "dabri",
@@ -11657,7 +11998,7 @@
   {
    "name": "daex",
    "description": "DAEX (formerly ADE) puts Claude Code, Codex, Cursor, Factory Droid, and OpenCode in one app. You…",
-   "source": "github:arul28/daex"
+   "source": "github:arul28/DAEX"
   },
   {
    "name": "daggerfall-js",
@@ -11745,6 +12086,11 @@
    "source": "github:opensearch-project/dashboards-desktop"
   },
   {
+   "name": "dashdiag",
+   "description": "OBD diagnostics for your Linux server..",
+   "source": "github:keyorixhq/dashdiag"
+  },
+  {
    "name": "dashi-taskboard",
    "description": "Modern and flexibly embeddable task panel, supporting Codex, DeepSeek Harness..",
    "source": "github:chuspeeism/dashi-taskboard"
@@ -11768,6 +12114,11 @@
    "name": "database-dossier",
    "description": "A User Interface for your databases.",
    "source": "github:nshiell/database-dossier"
+  },
+  {
+   "name": "databeam",
+   "description": "GUI wrapper for croc and sendme",
+   "source": "github:vinay-winai/DataBeam"
   },
   {
    "name": "datadock",
@@ -12090,6 +12441,11 @@
    "source": "github:misteranderson91/decky-sunshine-res-helper"
   },
   {
+   "name": "deco-chat",
+   "description": "Rooms where people and their Agents work together: chat, tasks and a shared doc. Includes a herdr…",
+   "source": "github:decocms/chat"
+  },
+  {
    "name": "decodium-4-0-core-shannon",
    "description": "Decodium 4.0 Core Shannon - FT8/FT4/FT2/Q65  UI Design IU8LMC Martino Merola Code  C++  Power…",
    "source": "github:iu8lmc/decodium-4.0-core-shannon"
@@ -12158,11 +12514,6 @@
    "name": "deeplens",
    "description": "🔍 EVM blockchain analytics, real-time monitoring, address profiling, entity mapping, fund-path…",
    "source": "github:alanisme/deeplens"
-  },
-  {
-   "name": "deepnotes",
-   "description": "End-to-end encrypted visual note-taking tool.",
-   "source": "github:DeepNotesApp/DeepNotes"
   },
   {
    "name": "deepread",
@@ -12325,11 +12676,6 @@
    "source": "github:hkdb/Densify"
   },
   {
-   "name": "dental-ark",
-   "description": "Free Community Edition dental clinic management software for local patients, appointments, FDI…",
-   "source": "github:hannes-wan/dental-ark-official"
-  },
-  {
    "name": "deplao",
    "description": "App Desktop integration Zalo, Facebook & Telegram  personal for Multi-Account management, CRM…",
    "source": "github:babyvibe/deplao-builder"
@@ -12438,6 +12784,11 @@
    "name": "desktop-yandex-home-app",
    "description": "PC application to control Yandex Smart Home: run scenarios, switch devices on and off.",
    "source": "github:onegamerstory/desktop-yandex.home-app"
+  },
+  {
+   "name": "desktop48",
+   "description": "A cross-platform desktop application for Pocket48..",
+   "source": "github:mirtu-ko/desktop48.app"
   },
   {
    "name": "desmume",
@@ -12640,6 +12991,11 @@
    "source": "github:K0rb3nD4ll4S/dibby-wemo-manager"
   },
   {
+   "name": "dicodeping",
+   "description": "A VPN client that offers free servers and one-click connection..",
+   "source": "github:mcodersir/dicodeping"
+  },
+  {
    "name": "dicomautomaton",
    "description": "Tools for working with medical physics data",
    "source": "github:hdclark/DICOMautomaton"
@@ -12805,6 +13161,11 @@
    "source": "github:playsin333/discord-nowcast"
   },
   {
+   "name": "discord-phoenix",
+   "description": "Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in…",
+   "source": "github:roxasytb/project-phoenix"
+  },
+  {
    "name": "discord-qt",
    "description": "Unofficial. Discord client powered by Node.JS and Qt Widgets.",
    "source": "github:ruslang02/discord-qt"
@@ -12826,8 +13187,8 @@
   },
   {
    "name": "discratcher",
-   "description": "No need for taking photos, calibrate automatically with one disc only| Use/contribute to community…",
-   "source": "github:popcornboom/discratcher"
+   "description": "DVD-R data-side carving and drive-timing calibration studio.",
+   "source": "github:POPCORNBOOM/Discratcher"
   },
   {
    "name": "diskern",
@@ -13126,8 +13487,8 @@
   },
   {
    "name": "donutbrowser",
-   "description": "The Most Private Anti-Detect Browser 🍩.",
-   "source": "github:zhom/donutbrowser"
+   "description": "<p>Donut Browser manages any number of isolated browser profiles. Each profile       keeps its own…",
+   "source": "github:donutbrowser/donutbrowser"
   },
   {
    "name": "doom-ascii",
@@ -13456,8 +13817,8 @@
   },
   {
    "name": "drig-race-driver",
-   "description": "DRIG: approach to decompile Race Driver: Grid (2008) game and patch it for modern systems..",
-   "source": "github:pipeknight/drig-race-driver"
+   "description": "Open-source engine for Race Driver: GRID (2008)",
+   "source": "github:PipeKnight/drig-race-driver"
   },
   {
    "name": "drill",
@@ -13468,6 +13829,11 @@
    "name": "driveclub-recomp",
    "description": "DriveClub (PS4, version 1.28) running natively on Windows.",
    "source": "github:overkilllabs3/driveclub-recomp"
+  },
+  {
+   "name": "drivecraft",
+   "description": "Sync the files of OneDrive, Dropbox, Box, and more with a folder",
+   "source": "github:fballiano/drivecraft"
   },
   {
    "name": "drivedeck",
@@ -13645,6 +14011,11 @@
    "source": "github:fuzhengwei/DSH-Java-Desktop"
   },
   {
+   "name": "dsh-launcher",
+   "description": "A desktop launcher for running multiple DeepSeek Harness (DSH) versions and instances side by…",
+   "source": "github:dsh-plugins/dsh-launcher"
+  },
+  {
    "name": "dsh-multiver",
    "description": "A lightweight, portable DeepSeek Harness (dsh) version manager for installing, switching, and…",
    "source": "github:k1-lihongrong/dsh-multiver"
@@ -13746,8 +14117,8 @@
   },
   {
    "name": "ducksdrive",
-   "description": "Google Drive (and other clouds) as a normal folder on Linux, with tray icon and transfer panel.",
-   "source": "github:patopatetico2-lab/ducksdrive"
+   "description": "<p>DucksDrive is a modern, lightweight Python (PySide6/Qt6) desktop client and GUI for mounting…",
+   "source": "github:Patopatetico2-lab/ducksdrive"
   },
   {
    "name": "duckstation",
@@ -13757,7 +14128,7 @@
   {
    "name": "duckstation-gpl",
    "description": "Fast PlayStation 1 emulator",
-   "source": "github:Kyuyrii/Duckstation-GPL"
+   "note": "resolve manually: AM pkgforge-dev/DuckStation-GPL-AppImage-Enhanced; AppImageHub Kyuyrii/Duckstation-GPL"
   },
   {
    "name": "ducky",
@@ -13825,6 +14196,11 @@
    "source": "github:duplicati/duplicati"
   },
   {
+   "name": "dupster",
+   "description": "Find duplicate files and free up space, safely",
+   "source": "github:karimz1/dupster"
+  },
+  {
    "name": "dure",
    "description": "Multi-agent AI workspace IDE",
    "source": "github:hebbianai/dure"
@@ -13863,6 +14239,11 @@
    "name": "dvdisaster",
    "description": "Additional error protection for CD/DVD media",
    "source": "github:speed47/dvdisaster"
+  },
+  {
+   "name": "dw2003",
+   "description": "Digimon World 3: Definitive Edition. Persona-style weakness combat, less grinding, a hunting…",
+   "source": "github:al4xdev/digimon-world-3-definitive-edition"
   },
   {
    "name": "dw2003recomp",
@@ -15061,7 +15442,7 @@
   },
   {
    "name": "etherpk-client",
-   "description": "The EtherPK client application..",
+   "description": "Notes, journals and tasks, in a folder of your own or encrypted and synced.",
    "source": "github:appsoftwareltd/etherpk-client"
   },
   {
@@ -15595,8 +15976,8 @@
   },
   {
    "name": "farrey",
-   "description": "Stickies-style sticky notes for your desktop. Type quick rich-text notes, or flip any sticker into…",
-   "source": "github:allenasat044-prog/farrey"
+   "description": "Sticky notes backed by Markdown files",
+   "source": "github:allenasat044-prog/Farrey"
   },
   {
    "name": "fashioncraft",
@@ -15670,8 +16051,8 @@
   },
   {
    "name": "fateui",
-   "description": "GUI workbench for the Pi Agent..",
-   "source": "github:master0ffate/fateui"
+   "description": "A local-first desktop interface for the Pi coding agent",
+   "source": "github:Master0fFate/fateUI"
   },
   {
    "name": "fathom",
@@ -15819,6 +16200,11 @@
    "source": "github:atabits/fern"
   },
   {
+   "name": "ferret",
+   "description": "Continue what you were doing on any of your devices. Local network only, no account, no telemetry..",
+   "source": "github:sofluffyos/ferret"
+  },
+  {
    "name": "ferricone",
    "description": "Play videos, music and streams, with a library beside the player",
    "source": "github:NobleDoodle/ferricone"
@@ -15905,8 +16291,8 @@
   },
   {
    "name": "ffmpegnodes",
-   "description": "Desktop node editor for ffmpeg: wire inputs, filters, encoders and outputs into one ffmpeg command..",
-   "source": "github:chrispzone/ffmpegnodes"
+   "description": "Node-based GUI for ffmpeg",
+   "source": "github:ChrisPZone/ffmpegnodes"
   },
   {
    "name": "ffta-recomp",
@@ -16054,6 +16440,11 @@
    "source": "github:Wallby/file-to-c"
   },
   {
+   "name": "fileapex",
+   "description": "Local-first file explorer for your own devices",
+   "source": "github:byhowiecreations/FileApex"
+  },
+  {
    "name": "filegram",
    "description": "Disk space analyzer with an interactive treemap",
    "source": "github:filegram/filegram-desktop"
@@ -16075,7 +16466,7 @@
   },
   {
    "name": "filepad",
-   "description": "Controller-friendly file browser for Linux (Steam Deck Gaming Mode)..",
+   "description": "Controller-friendly file browser",
    "source": "github:ryanhossain9797/filepad"
   },
   {
@@ -16550,7 +16941,7 @@
   },
   {
    "name": "flowie",
-   "description": "A fast, keyboard-first outliner for Mac/Windows: zoom, links, mirrors, LaTeX math and MCP — all…",
+   "description": "A fast, keyboard-first outliner for thinking in lists",
    "source": "github:wesleyel/flowie"
   },
   {
@@ -16710,7 +17101,7 @@
   },
   {
    "name": "flymd",
-   "description": "High-performance Markdown note-taking tool! Free AI, smart notes, TODO push, local knowledge base…",
+   "description": "飞速 Markdown 编辑器",
    "source": "github:flyhunterl/flymd"
   },
   {
@@ -16907,6 +17298,11 @@
    "name": "forge",
    "description": "Fast, model-agnostic AI coding harness and CLI in Rust — routes every task to the optimal model…",
    "source": "github:adulari/forge"
+  },
+  {
+   "name": "forgehub",
+   "description": "Desktop app for ComfyUI workflows on Runpod Serverless",
+   "source": "github:huchukato/ForgeHub"
   },
   {
    "name": "forgepilot",
@@ -17169,6 +17565,11 @@
    "source": "github:drowe67/freedv-gui"
   },
   {
+   "name": "freehand",
+   "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash…",
+   "source": "github:microsoft/freehand"
+  },
+  {
    "name": "freelasercut",
    "description": "Laser engraving and cutting for GRBL machines",
    "source": "github:fringuello79/FreeLaserCut"
@@ -17289,11 +17690,6 @@
    "source": "github:pkgforge-dev/Fretboard-AppImage"
   },
   {
-   "name": "fretboard-lab",
-   "description": "Free Community Edition guitar chord chart maker and chord finder for playable voicings, alternate…",
-   "source": "github:hannes-wan/fretboard-lab-official"
-  },
-  {
    "name": "fretwire",
    "description": "An independent, from-scratch native Linux editor for the Line 6 HX/Helix family.",
    "source": "github:john-baxter-dev/fretwire"
@@ -17360,13 +17756,18 @@
   },
   {
    "name": "frond",
-   "description": "A PDA emulator, for running apps and games and writing your own.",
+   "description": "Palm OS emulator",
    "source": "github:roge-rm/frond"
   },
   {
    "name": "front-porch-ai",
    "description": "Local-first AI character chat & roleplay for Windows/macOS/Linux — a living Realism Engine…",
    "source": "github:linux4life1/front-porch-ai"
+  },
+  {
+   "name": "frontend",
+   "description": "Task manager app..",
+   "source": "github:tmgr-dev/frontend"
   },
   {
    "name": "frontimer",
@@ -17417,6 +17818,16 @@
    "name": "ftm",
    "description": "Share your Foundry VTT world without port forwarding",
    "source": "github:sthbryan/ftm"
+  },
+  {
+   "name": "ftpeach",
+   "description": "FTP, FTPS, SFTP and WebDAV file transfer client",
+   "source": "github:Smooveemaan/FTPeach"
+  },
+  {
+   "name": "fugue",
+   "description": "<p>Fugue is a node-based app for AI workflows on Linux. You wire steps together (a prompt, a…",
+   "source": "github:bmaltais/fugue"
   },
   {
    "name": "fulgur",
@@ -17884,6 +18295,11 @@
    "source": "github:GenesisKernel/genesis-front"
   },
   {
+   "name": "genesis-grid",
+   "description": "A one-click local AI desktop",
+   "source": "github:Coraje187/genesis-grid"
+  },
+  {
    "name": "genet",
    "description": "General Purpose Network Analyzer",
    "source": "github:genet-app/genet"
@@ -18252,6 +18668,11 @@
    "name": "gitgud",
    "description": "Get Gud at Git !.",
    "source": "github:zeuros/gitgud"
+  },
+  {
+   "name": "gitgui",
+   "description": "A desktop workspace for Git repositories",
+   "source": "github:wizrd969/gitgui"
   },
   {
    "name": "githoard",
@@ -19309,6 +19730,11 @@
    "source": "github:dwsdolce/guitar_tap"
   },
   {
+   "name": "guitarist-tools",
+   "description": "A free, local-first guitar practice studio, tablature workstation, Neural Amp Modeler rig, and AI…",
+   "source": "github:Guitarist-Tools/guitarist.tools"
+  },
+  {
    "name": "guitarlab",
    "description": "A desktop app for consolidating your band's setlist and actually practising the guitar - Guitar…",
    "source": "github:paulobrandaodev/guitarlab"
@@ -19538,6 +19964,11 @@
    "source": "github:ABColliver/HarnessForge-Public"
   },
   {
+   "name": "harnesst",
+   "description": "Harnesst for macOS, Windows and Linux",
+   "source": "github:jr-k/harnesst"
+  },
+  {
    "name": "harnex",
    "description": "Harnex — agent harness, desktop edition.",
    "source": "github:debug2048/Harnex"
@@ -19566,6 +19997,11 @@
    "name": "hash-gui",
    "description": "Hash-GUI (GUI frontend for Hashcat)",
    "source": "github:R0h1tAnand/Hash-GUI"
+  },
+  {
+   "name": "hashcat-gui",
+   "description": "A graphical user interface for hashcat, the password recovery utility..",
+   "source": "github:rgroesslinger/hashcat-gui"
   },
   {
    "name": "hashcat-reactor",
@@ -19883,6 +20319,11 @@
    "source": "github:kaishi00/hermes-conduit-desktop"
   },
   {
+   "name": "hermes-desktop-pet",
+   "description": "Hermes Desktop Pet — Interactive AI Companion (Electron, Pixi.js, Live2D & Three.js)",
+   "source": "github:KarmaSenzu/Hermes-Desktop-Pet"
+  },
+  {
    "name": "hermes-desktop-rust",
    "description": "The best way to use Hermes Agent on your computer!.",
    "source": "github:hermes-webui/hermes-desktop-rust"
@@ -20168,6 +20609,11 @@
    "source": "github:kprakz/homeflix"
   },
   {
+   "name": "homekaraoke",
+   "description": "Home karaoke application for macOS - YouTube streaming, local library, queue system..",
+   "source": "github:zalun/karaoke-app"
+  },
+  {
    "name": "homelander",
    "description": "Desktop app that automates apartment applications on ImmobilienScout24 — polls listings and…",
    "source": "github:B1Z0N/homelander"
@@ -20219,7 +20665,7 @@
   },
   {
    "name": "hookecho",
-   "description": "Live weather radar without the clutter — see rain, warnings, lightning, forecasts, and storm…",
+   "description": "Advanced NEXRAD weather radar viewer",
    "source": "github:d4vid87/hookecho"
   },
   {
@@ -20468,6 +20914,11 @@
    "source": "github:linuxhw/hw-probe"
   },
   {
+   "name": "hwai-ps5-recomp",
+   "description": "Native PlayStation 5 static recompilation port of Hyrule Warriors: Age of Imprisonment (PPSA99202…",
+   "source": "github:cloudiny/hwai-ps5-recomp"
+  },
+  {
    "name": "hxlinux",
    "description": "Open source HX Stomp XL editor for Linux - Built with Tauri (Rust + TypeScript).",
    "source": "github:scrouik/hxlinux"
@@ -20698,11 +21149,6 @@
    "source": "github:icodehq/icode-workbench"
   },
   {
-   "name": "icq",
-   "description": "Retrogram - ICQ Remastered based on whatsapp/telegram.",
-   "source": "github:felix-helleckes/icq"
-  },
-  {
    "name": "icy-tools",
    "description": "A collection of ansi/bbs related applications.",
    "source": "github:mkrueger/icy_tools"
@@ -20776,6 +21222,11 @@
    "name": "igloo-desktop",
    "description": "Frostr desktop signer and key management app",
    "source": "github:FROSTR-ORG/igloo-desktop"
+  },
+  {
+   "name": "igni-app",
+   "description": "Igni's desktop app and its web UI. The desktop app (clients/tauri, Tauri).",
+   "source": "github:ignite-ember/igni-app"
   },
   {
    "name": "ignite",
@@ -20909,8 +21360,8 @@
   },
   {
    "name": "immuch360",
-   "description": "Your media. Any screen. Every perspective. Free, open source app for your photos and videos, flat…",
-   "source": "github:freekc/immuch360"
+   "description": "<p>Immuch360 Desktop is the computer version of Immuch360, a media app for 360° photos and videos…",
+   "source": "github:freeKC/Immuch360"
   },
   {
    "name": "impact",
@@ -21228,6 +21679,11 @@
    "source": "github:ripwords/insta360-luna-ultra-desktop"
   },
   {
+   "name": "instafast-plus",
+   "description": "InstaFast Plus is a Rust desktop client for Instagram with per-account browser sessions and an…",
+   "source": "github:lucasapolinarioo/instafast-plus"
+  },
+  {
    "name": "instaloader-gui-wrapper",
    "description": "A desktop application that provides a user-friendly graphical interface for downloading content…",
    "source": "github:marhensa/instaloader-gui-wrapper"
@@ -21241,6 +21697,11 @@
    "name": "insulator2",
    "description": "A client UI to inspect Kafka topics, consume, produce and much more.",
    "source": "github:andrewinci/insulator2"
+  },
+  {
+   "name": "integra-obc",
+   "description": "Integra OBC: scene editor, renderer and asset database for broadcast graphics..",
+   "source": "github:mattu77/integra-obc"
   },
   {
    "name": "intelligentmixvideo",
@@ -21668,6 +22129,11 @@
    "source": "github:reply-team/jason-ai"
   },
   {
+   "name": "jasperengine",
+   "description": "Build cross-platform 2D/3D games with Lua or C++",
+   "source": "github:Arakuma-Studio/JasperEngine"
+  },
+  {
    "name": "jasterix",
    "description": "C++ Library for EUROCONTROL's ASTERIX to JSON conversion.",
    "source": "github:openatsgmbh/jasterix"
@@ -21869,7 +22335,7 @@
   },
   {
    "name": "jiyue",
-   "description": "Jiyue 霁月: a local-first Markdown notes app in Rust (GPUI) with live preview, CJK search and S3…",
+   "description": "<p>Jiyue is a local-first Markdown note-taking app built with Rust and GPUI. Your notes stay as…",
    "source": "github:limitcool/jiyue"
   },
   {
@@ -22066,6 +22532,21 @@
    "name": "jsDevCleaner",
    "description": "Find and remove the caches, SDKs and build folders your dev tools leave behind",
    "note": "resolve manually: https://www.budbrain.de/appimage/jsdevcleaner-x86_64.AppImage"
+  },
+  {
+   "name": "jsFestiveDesk",
+   "description": "<p>A beautiful Christmas tree stands on your desktop, its lights twinkling, presents underneath…",
+   "note": "resolve manually: https://www.budbrain.de/appimage/jsfestivedesk-x86_64.AppImage"
+  },
+  {
+   "name": "jsFluffel",
+   "description": "<p>Every egg hatches into a surprise: a bunny, a little bear, a kitten, a tiny dragon or a lamb…",
+   "note": "resolve manually: https://www.budbrain.de/appimage/jsfluffel-x86_64.AppImage"
+  },
+  {
+   "name": "jsGasKostenRechner",
+   "description": "<p>Enter your previous and current meter reading – the app converts the cubic metres into kWh just…",
+   "note": "resolve manually: https://www.budbrain.de/appimage/jsgaskostenrechner-x86_64.AppImage"
   },
   {
    "name": "jsNetMonitor",
@@ -22268,6 +22749,11 @@
    "source": "github:pkgforge-dev/kaffeine-AppImage"
   },
   {
+   "name": "kagan",
+   "description": "Open-source desktop app for AI coding agents. Run Claude Code, Codex, and more in terminals…",
+   "source": "github:kagan-sh/kagan"
+  },
+  {
    "name": "kage",
    "description": "Metasploit GUI",
    "source": "github:WayzDev/Kage"
@@ -22426,6 +22912,11 @@
    "name": "kaptn",
    "description": "A powerful K8s development tool.",
    "source": "github:oslabs-beta/kaptn"
+  },
+  {
+   "name": "kapture",
+   "description": "Kapture — Wireshark for Kafka events",
+   "source": "github:conduktor/kapture"
   },
   {
    "name": "karasu",
@@ -22663,6 +23154,11 @@
    "source": "github:enisgetmez/Kement"
   },
   {
+   "name": "kennel",
+   "description": "Every coding agent, one window: Claude Code, Codex and 30 more agent CLIs as native tabs that come…",
+   "source": "github:xevrion/kennel"
+  },
+  {
    "name": "kenote",
    "description": "A minimal, lightning-fast, local-first Raycast-inspired markdown note-taking app for Windows…",
    "source": "github:yetemgetab/kenote"
@@ -22674,8 +23170,8 @@
   },
   {
    "name": "kensidian",
-   "description": "A fast, lightweight, and clean local desktop Markdown app. Comes with a Project Mode for browsing…",
-   "source": "github:candrasp/kensidian"
+   "description": "A lightweight Obsidian-style Markdown note-taking app",
+   "source": "github:candrasp/Kensidian"
   },
   {
    "name": "kept",
@@ -22898,6 +23394,11 @@
    "source": "github:juanmonleon/kika-release"
   },
   {
+   "name": "kikakuka",
+   "description": "Kikakuka — KiCad Workspace, Panelization, Build Variants, Differ & FreeCAD PCB Bending and…",
+   "source": "github:buganini/kikakuka"
+  },
+  {
    "name": "kiki",
    "description": "Open-source multi-model AI agent workbench (Desktop GUI, TUI & Web) — dispatch subagents across…",
    "source": "github:x-t-e-r/kiki"
@@ -22936,6 +23437,11 @@
    "name": "kimitzu-client",
    "description": "Kimitzu Client",
    "source": "github:kimitzu/kimitzu-client"
+  },
+  {
+   "name": "kimivibe",
+   "description": "KimiVibe Desktop App",
+   "source": "github:deepvibe-eu/KimiVibe"
   },
   {
    "name": "kimix",
@@ -23108,6 +23614,11 @@
    "source": "github:aimok04/kitshn"
   },
   {
+   "name": "kitty-app",
+   "description": "A cute black kitten that lives on your desktop and keeps you company while you study or work…",
+   "source": "github:nour-rayann/kitty-app"
+  },
+  {
    "name": "kitty-ng",
    "description": "Portable SSH client",
    "source": "github:nr084/KiTTY-ng"
@@ -23191,6 +23702,11 @@
    "name": "klaussy-desktop",
    "description": "The agent-first IDE: run a fleet of coding agents (Claude Code, Codex, Gemini, Copilot…",
    "source": "github:steph-dove/klaussy-desktop"
+  },
+  {
+   "name": "klausvibe",
+   "description": "KlausVibe Desktop App",
+   "source": "github:deepvibe-eu/KlausVibe"
   },
   {
    "name": "kleiner-brauhelfer-2",
@@ -23603,6 +24119,11 @@
    "source": "github:loriberdarmath-ctrl/kturtle"
   },
   {
+   "name": "kuai",
+   "description": "Desktop client running Claude Code and Codex on the server: terminal with constant disconnection…",
+   "source": "github:finmoor/kuai"
+  },
+  {
    "name": "kuai-ping",
    "description": "Lightweight network ping tool - Tauri 2 + Vue 3.",
    "source": "github:wljslmzcn/kuai-ping"
@@ -23651,6 +24172,11 @@
    "name": "kubetable",
    "description": "Local-first desktop client for discovering, connecting to, and querying databases running inside…",
    "source": "github:kubetable/kubetable"
+  },
+  {
+   "name": "kubetower",
+   "description": "Kubernetes console for your desktop and your cluster — Windows, macOS, Linux, or in-cluster with…",
+   "source": "github:thonicdev/kubetower"
   },
   {
    "name": "kubeverse",
@@ -23868,6 +24394,11 @@
    "source": "github:wyyadd/lala"
   },
   {
+   "name": "lamavibe",
+   "description": "LamaVibe Desktop App",
+   "source": "github:deepvibe-eu/LamaVibe"
+  },
+  {
    "name": "lambda-lantern",
    "description": "A 3D game about functional programming patterns.",
    "source": "github:lettier/lambda-lantern"
@@ -24023,6 +24554,11 @@
    "source": "github:erroralex/Latent-Model-Organizer"
   },
   {
+   "name": "lattes-manager",
+   "description": "Desktop application for organizing your Lattes Curriculum and supporting documents for each item…",
+   "source": "github:NEPEM-UFSC/lattes_manager"
+  },
+  {
    "name": "lattice",
    "description": "A local-first, agent-first LaTeX writing app for macOS: live PDF, annotations, papers and Overleaf…",
    "source": "github:leo1oel/lattice"
@@ -24043,6 +24579,11 @@
    "source": "github:uxandai/launchme"
   },
   {
+   "name": "laurel",
+   "description": "Build, run and switch between game builds on Linux, on AMD or NVIDIA.",
+   "source": "github:iamn4m3l3ss/laurel"
+  },
+  {
    "name": "lawvault",
    "description": "Based on the local Chinese laws and regulations database, it can be connected to any AI interface…",
    "source": "github:byronleeeee/lawvault"
@@ -24061,6 +24602,11 @@
    "name": "layerzero",
    "description": "LayerZero Studio v2.1 - Universal 3MF AI Printability & Aesthetics Optimizer",
    "source": "github:nnmduc/layerzero"
+  },
+  {
+   "name": "layoutcraft",
+   "description": "Independent reimplementation of a .vsdx, draw.io and excalidraw file compatible Diagram Software..",
+   "source": "github:taron-sys/layoutcraft"
   },
   {
    "name": "lazap",
@@ -24177,6 +24723,11 @@
    "source": "github:esmworks/leafdesk"
   },
   {
+   "name": "leafflasher-pc",
+   "description": "<p>Open-source Windows and Linux desktop ROM, payload.bin, partition .img, and ADB Sideload…",
+   "source": "github:devvsid/LeafFlasher-PC"
+  },
+  {
    "name": "leaflet",
    "description": "POSP official notes application, written in flutter, beautiful, fast and secure.",
    "source": "github:PotatoProject/Leaflet"
@@ -24205,6 +24756,11 @@
    "name": "learnharness",
    "description": "An agent harness for learning: adaptive teaching, practice, and a persistent knowledge graph.",
    "source": "github:amosblomqvist/learnharness"
+  },
+  {
+   "name": "learnx",
+   "description": "learnX for Tsinghua Web Learning.",
+   "source": "github:robertying/learnX"
   },
   {
    "name": "leathercad",
@@ -24297,6 +24853,11 @@
    "source": "github:ateleris/legit"
   },
   {
+   "name": "lekis-music",
+   "description": "<p>Lekis Music is a cross-platform music player with a Rust audio core for local libraries…",
+   "source": "github:aoxzh/lekis-music"
+  },
+  {
    "name": "lemon",
    "description": "A tiny judging environment for OI contest based on Project_LemonPlus",
    "source": "github:iotang/Project_LemonLime"
@@ -24345,6 +24906,11 @@
    "name": "lenspect",
    "description": "A lightweight security threat scanner intended to make malware detection more accessible and…",
    "source": "github:vmkspv/lenspect"
+  },
+  {
+   "name": "lenstica",
+   "description": "Secure your dev machine - set package cooldowns, find malicious software, exposed secrets…",
+   "source": "github:lenstica/lenstica"
   },
   {
    "name": "leocad",
@@ -24802,6 +25368,11 @@
    "source": "github:lostdesign/linked"
   },
   {
+   "name": "linker",
+   "description": "An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site…",
+   "source": "github:chenhg5/linker"
+  },
+  {
    "name": "linkgauge",
    "description": "A cross-platform iperf3 desktop GUI built with Rust, Tauri, and Vue for TCP/UDP/Ping testing…",
    "source": "github:kissmonx/linkgauge"
@@ -24894,6 +25465,11 @@
    "name": "linwood-butterfly",
    "description": "Powerful, minimalistic, cross-platform, note-taking app.",
    "source": "github:LinwoodDev/Butterfly"
+  },
+  {
+   "name": "linxira-zeta",
+   "description": "Zeta desktop shell: Electron 45 hosting the Work Studio and Stats UI from the standalone Zeta…",
+   "source": "github:Linxira-OS/linxira-zeta"
   },
   {
    "name": "linxiv",
@@ -25496,6 +26072,11 @@
    "source": "github:Chaos-Tic/Lorenz"
   },
   {
+   "name": "loricad",
+   "description": "LoriCAD, a 2D CAD program",
+   "source": "github:OpenEngineeringSoftware/LoriCAD"
+  },
+  {
    "name": "lorien",
    "description": "Infinite canvas drawing/whiteboarding app.",
    "source": "github:Portable-Linux-Apps/Lorien-AppImage"
@@ -25584,11 +26165,6 @@
    "name": "lovshot",
    "description": "Lightweight screenshot & GIF recorder for Windows, macOS and Linux.",
    "source": "github:markshawn2020/lovshot"
-  },
-  {
-   "name": "lowend-forge",
-   "description": "Free Community Edition bass tab generator and bass transcription software for local audio-to-tab…",
-   "source": "github:hannes-wan/lowend-forge-official"
   },
   {
    "name": "lownotes",
@@ -25699,6 +26275,11 @@
    "name": "lug-helper",
    "description": "Easily install Star Citizen on Linux - The Linux Users Group Helper Script.",
    "source": "github:starcitizen-lug/lug-helper"
+  },
+  {
+   "name": "lugforth",
+   "description": "Forth interpreter",
+   "source": "github:luginf/lugforth"
   },
   {
    "name": "lukan",
@@ -26037,7 +26618,7 @@
   {
    "name": "macrohardtodo",
    "description": "A local-first, simple and light desktop task management application (Tauri 2 + React + TypeScript)..",
-   "source": "github:lei-ctyh/macrohardtodo"
+   "source": "github:lei-ctyh/MacroHardTodo"
   },
   {
    "name": "macronyx",
@@ -26083,6 +26664,11 @@
    "name": "mages",
    "description": "Experimental Matrix chat client",
    "source": "github:mlm-games/Mages"
+  },
+  {
+   "name": "maggba",
+   "description": "Game Boy Advance, Game Boy, Game Boy Color and Mega Duck emulator",
+   "source": "github:Armulation/magGBA"
   },
   {
    "name": "magic",
@@ -26246,8 +26832,8 @@
   },
   {
    "name": "makroplus",
-   "description": "Windows shortcut manager for keyboard, mouse and touchpad. English/Turkish UI, app shortcut…",
-   "source": "github:yafermys/makroplus"
+   "description": "Keyboard, mouse and touchpad shortcuts, multi-app workflows and clipboard",
+   "source": "github:yafermys/MakroPlus"
   },
   {
    "name": "malgel",
@@ -26328,11 +26914,6 @@
    "name": "mangajanaigui",
    "description": "Upscale manga and images with ONNX models on NVIDIA TensorRT",
    "source": "github:the-database/MangaJaNaiGUI"
-  },
-  {
-   "name": "mangayomi",
-   "description": "Free and open source application for reading manga, novels, and watching animes available.",
-   "source": "github:kodjodevf/mangayomi"
   },
   {
    "name": "mangbandclient",
@@ -26760,6 +27341,11 @@
    "source": "github:mattermost/desktop"
   },
   {
+   "name": "matty",
+   "description": "A native Mattermost client..",
+   "source": "github:karyalabs/matty"
+  },
+  {
    "name": "maui-sherpa",
    "description": "Let MAUI Sherpa guide you through all your .NET MAUI dev environment needs.",
    "source": "github:redth/maui.sherpa"
@@ -27040,9 +27626,9 @@
    "source": "github:akilaisadev/meduza-music"
   },
   {
-   "name": "meeting-transcriber",
-   "description": "AvaNevis private meeting recorder and local AI transcriber",
-   "source": "github:AmirArshad/meeting-transcriber"
+   "name": "meetmind",
+   "description": "Records your computer's audio and microphone during online meetings, transcribes them and writes…",
+   "source": "github:aslahtp/meetmind"
   },
   {
    "name": "megacubo",
@@ -27900,6 +28486,11 @@
    "source": "github:aneeshtigga/minitor"
   },
   {
+   "name": "minivibe",
+   "description": "MiniVibe Desktop App",
+   "source": "github:deepvibe-eu/MiniVibe"
+  },
+  {
    "name": "minizinc-ide",
    "description": "A free and open-source constraint modeling language.",
    "source": "github:MiniZinc/MiniZincIDE"
@@ -28530,7 +29121,7 @@
   },
   {
    "name": "moonlight-web",
-   "description": "Play your PC games anywhere, directly in your browser. A web-based Moonlight client for streaming…",
+   "description": "Stream your gaming PC to any browser",
    "source": "github:linckosz/moonlight-web"
   },
   {
@@ -28677,6 +29268,11 @@
    "name": "mothball",
    "description": "Every project you clone, build and forget keeps its node_modules, build, .dart_tool, Pods, target…",
    "source": "github:herocodess/mothball"
+  },
+  {
+   "name": "motlyscl",
+   "description": "<p>MotlySCL is a standalone SoundCloud desktop music player written in pure native Rust…",
+   "source": "github:motly-suana/MotlySCL"
   },
   {
    "name": "motobudsdesktoputility",
@@ -28909,6 +29505,11 @@
    "source": "github:AmrEmad0/MTTL-W01_APP"
   },
   {
+   "name": "mudengine",
+   "description": "Modern cross-platform client, terminal and reactive automation engine for MajorMUD / GreaterMUD…",
+   "source": "github:rayzorben/mudengine"
+  },
+  {
    "name": "mudita-center",
    "description": "Mudita Center Electron App.",
    "source": "github:mudita/mudita-center"
@@ -29115,7 +29716,7 @@
   },
   {
    "name": "muselink",
-   "description": "MuseLink remotely connects Muse to authorized files across multiple Windows, Linux, and macOS…",
+   "description": "MuseLink remotely connects multiple Muses to authorized files across Windows, Linux, and macOS…",
    "source": "github:Aenvo/MuseLink"
   },
   {
@@ -29167,6 +29768,11 @@
    "name": "musica",
    "description": "Structure-first audio separation via dynamic mincut — spectral graph methods in Rust.",
    "source": "github:ruvnet/musica"
+  },
+  {
+   "name": "musical-clock",
+   "description": "A circular clock that plays music videos when lyrics match the time..",
+   "source": "github:rydercalmdown/musical-clock"
   },
   {
    "name": "musicalypse",
@@ -29232,6 +29838,11 @@
    "name": "muwire",
    "description": "A file sharing client for I2P.",
    "source": "github:zlatinb/muwire"
+  },
+  {
+   "name": "mux",
+   "description": "Your AI agent. Your models. Your infra. Anywhere.",
+   "source": "github:jchristn/Mux"
   },
   {
    "name": "muxel",
@@ -30229,6 +30840,11 @@
    "source": "github:thegh0sts/nhl-21-ps4-port"
   },
   {
+   "name": "nhlhitzpro-recomp",
+   "description": "Play NHL Hitz Pro",
+   "source": "github:dalves408/nhlhitzpro-recomp"
+  },
+  {
    "name": "nicebucket",
    "description": "A fast, private, open-source S3 GUI.",
    "source": "github:nicebucket-org/nicebucket"
@@ -30813,6 +31429,11 @@
    "source": "github:confeden/nova-prism"
   },
   {
+   "name": "novai",
+   "description": "NOVAI 2.0 integrates generation, editing, batch production and material management into the same…",
+   "source": "github:invaders-2/novai-infinite-canvas"
+  },
+  {
    "name": "novapersonalagent",
    "description": "Nova Personal Agent (NPA) desktop client",
    "source": "github:deepnovacore/NovaPersonalAgent"
@@ -30876,6 +31497,11 @@
    "name": "ns2bench",
    "description": "See, hear and drive a game console by hand or by AI agents",
    "source": "github:phantomptr/ns2bench"
+  },
+  {
+   "name": "nsd3recomp",
+   "description": "Diablo III, built on your PC from your own PS4 copy",
+   "source": "github:loremipsum1077/NSD3Recomp"
   },
   {
    "name": "nsgo-game-editor",
@@ -31201,6 +31827,11 @@
    "name": "ocarina-atlas",
    "description": "Interactive Ocarina of Time Remake map & live telemetry launcher",
    "source": "github:antonioalvromero/Ocarina-Atlas"
+  },
+  {
+   "name": "ocarina-journal",
+   "description": "Unofficial read-only Windows companion journal for the Longshot Ocarina of Time PC recompilation…",
+   "source": "github:KeyErrorFinn/ocarina-journal"
   },
   {
    "name": "ocat",
@@ -32098,6 +32729,11 @@
    "source": "github:bucknova/Open-SSTV"
   },
   {
+   "name": "open-suite",
+   "description": "Open web security testing proxy",
+   "source": "github:scottsturrock/open-suite"
+  },
+  {
    "name": "open-switch",
    "description": "An elegant, efficient desktop application for managing AI providers, MCP servers, and global…",
    "source": "github:fengshao1227/open-switch"
@@ -32204,8 +32840,8 @@
   },
   {
    "name": "openbar",
-   "description": "The Dynamic Island for your AI agents. Claude Code, Codex and more in your Mac's notch, plus a…",
-   "source": "github:mf-deev/openbar"
+   "description": "Dynamic Island for Linux",
+   "note": "resolve manually: AM mf-deev/openbar; AppImageHub wrr-studio/OpenBar"
   },
   {
    "name": "openbatteryinformation",
@@ -32638,6 +33274,11 @@
    "source": "github:openselfhosting/openkey"
   },
   {
+   "name": "openkrush",
+   "description": "A KKnD and KKnD2 mod on OpenRA engine..",
+   "source": "github:icereaper/openkrush"
+  },
+  {
    "name": "openlamt",
    "description": "Power control and KVM for Intel AMT devices",
    "source": "github:Srv-02/OpenLAMT"
@@ -32711,6 +33352,11 @@
    "name": "openmcm2",
    "description": "Open-source engine for Motocross Madness 2, rewritten from scratch in Rust. Native on macOS…",
    "source": "github:crspytopgn/openmcm2"
+  },
+  {
+   "name": "openmind-harness",
+   "description": "OpenMind Harness desktop shell for Windows and Linux",
+   "source": "github:tjcrims0nx/openmind-harness"
   },
   {
    "name": "openmohaa",
@@ -32963,6 +33609,11 @@
    "source": "github:clhome/openscreenPlus"
   },
   {
+   "name": "opensees-studio",
+   "description": "OpenSees, but with a GUI. Draw frames, assign materials, run pushover and time-history, inspect…",
+   "source": "github:ogunc/opensees-studio"
+  },
+  {
    "name": "opensgolf",
    "description": "Build and run a golf resort (a free engine that plays like SimGolf)",
    "source": "github:crspytopgn/opensgolf"
@@ -33073,6 +33724,11 @@
    "source": "github:zahidcakici/opentainer"
   },
   {
+   "name": "opentakeoff",
+   "description": "Construction takeoff and estimating",
+   "source": "github:Kentucky-ai/opentakeoff"
+  },
+  {
    "name": "opentang",
    "description": "A starting place for aspiring devs, seasoned teams and nerds alike.",
    "source": "github:koba42corp/opentang"
@@ -33091,6 +33747,11 @@
    "name": "opentesarena",
    "description": "Unofficial. OpenTESArena. An open-source recreation of The Elder Scrolls: Arena with modern system…",
    "source": "github:pkgforge-dev/opentesarena-appimage"
+  },
+  {
+   "name": "opentick",
+   "description": "Open-source TickTick-style task manager",
+   "source": "github:JebbyCodes/OpenTick"
   },
   {
    "name": "opentimetracker",
@@ -33336,6 +33997,11 @@
    "name": "orbit",
    "description": "A cross-platform desktop app for searching, reading, and resuming local AI coding-agent sessions…",
    "source": "github:thedartsco/orbit"
+  },
+  {
+   "name": "orbitals-ps5-port",
+   "description": "PS5 static recompilation port (no game files, keys, or firmware included)..",
+   "source": "github:cloudiny/orb-ps5-recomp"
   },
   {
    "name": "orbitalspcrecomp",
@@ -33773,6 +34439,11 @@
    "source": "github:overte-org/overte"
   },
   {
+   "name": "overtimenhl19",
+   "description": "NHL 19 on shadPS4: rosters, patch and online play",
+   "source": "github:MatusRiedl/nhl19-pc-online-overtime"
+  },
+  {
    "name": "ovideo",
    "description": "<ul>   <li>Create videos</li>   <li>Add animations</li>   <li>Edit frames</li> </ul>",
    "source": "github:colin-i/ostream"
@@ -33794,8 +34465,8 @@
   },
   {
    "name": "ownbase",
-   "description": "OwnBase: a self-hosted team workspace..",
-   "source": "github:blazeiscoding/ownbase"
+   "description": "OwnBase — self-hosted team chat",
+   "source": "github:Blazeiscoding/OwnBase"
   },
   {
    "name": "owncloud",
@@ -33823,9 +34494,19 @@
    "source": "github:sumit-poudel/oWtE"
   },
   {
+   "name": "oxbow",
+   "description": "Oxbow, a Git client",
+   "source": "github:MrFreeZZZ/oxbow"
+  },
+  {
    "name": "oxen-gui-wallet",
    "description": "Oxen electron GUI wallet.",
    "source": "github:oxen-io/oxen-electron-gui-wallet"
+  },
+  {
+   "name": "oxen-harness",
+   "description": "An agentic harness which uses models from the Oxen.ai router, and let's you export traces as…",
+   "source": "github:gschoeni/oxen-harness"
   },
   {
    "name": "oxicord",
@@ -33836,6 +34517,11 @@
    "name": "oxide-dock",
    "description": "Rust + Vue 3 + Tauri v2 desktop starter - CI/CD, testing, and cross-platform releases out of the…",
    "source": "github:fridzema/oxide-dock"
+  },
+  {
+   "name": "oxidemerge",
+   "description": "OxideMerge - the cross-platform diff and merge tool..",
+   "source": "github:kuopinghsu/oxidemerge"
   },
   {
    "name": "oxideterm",
@@ -34138,6 +34824,11 @@
    "source": "github:zibbozz/paneldeck"
   },
   {
+   "name": "paneless",
+   "description": "Paneless 1.0.0-beta.8",
+   "source": "github:Stiviemain/paneless"
+  },
+  {
    "name": "panes",
    "description": "Open Source panel to orchestrate agents, terminal, and git.",
    "source": "github:wygoralves/panes"
@@ -34348,6 +35039,11 @@
    "source": "github:mudler/parakeet.cpp"
   },
   {
+   "name": "parallax",
+   "description": "Parallax is a slide editor. Put live graphs, physics and circuit diagrams, equations and 3D…",
+   "source": "github:jbirky/parallax-presentations"
+  },
+  {
    "name": "parallel-code",
    "description": "Run Claude Code, Codex, and Gemini side by side — each in its own git worktree.",
    "source": "github:johannesjo/parallel-code"
@@ -34366,6 +35062,11 @@
    "name": "paranoia",
    "description": "Paranoia — open-source reverse engineering platform",
    "source": "github:Altumptic/paranoia"
+  },
+  {
+   "name": "paraviz",
+   "description": "Fast, zero-bloat 3D scientific visualization — in a single native app or directly in your browser..",
+   "source": "github:dimitritimoz/paraviz"
   },
   {
    "name": "parcad",
@@ -34566,11 +35267,6 @@
    "name": "pc6001vx",
    "description": "NEC PC-6001(a.k.a NEC TREK) emulator",
    "source": "github:eighttails/PC6001VX"
-  },
-  {
-   "name": "pcap-surgery",
-   "description": "Free Community Edition PCAP analyzer and PCAP editor for local packet detail, bounded rewrite…",
-   "source": "github:hannes-wan/pcap-surgery-official"
   },
   {
    "name": "pcb-tracer",
@@ -35028,6 +35724,11 @@
    "source": "github:Pext/Pext"
   },
   {
+   "name": "pezmax-go",
+   "description": "A desktop application for sharing and organizing learning materials, centrally managing test…",
+   "source": "github:pezmax/pezmax-go"
+  },
+  {
    "name": "pezzhub",
    "description": "Installa pezzhub sulle TV Samsung (Tizen)",
    "source": "github:ceres077/pezzhub-releases"
@@ -35144,7 +35845,7 @@
   },
   {
    "name": "photopane",
-   "description": "Lightweight, offline image editor for Windows, macOS, and Linux — PSD layers, live GPU…",
+   "description": "Lightweight image editor",
    "source": "github:sokoloff-rv/photopane"
   },
   {
@@ -35700,7 +36401,7 @@
   {
    "name": "pkg2appimage",
    "description": "<p>pkg2appimage is a tool that lets you generate AppImage files from existing packages. An…",
-   "note": "resolve manually: AM AppImageCommunity/pkg2appimage; AppImageHub AppImage/pkg2appimage"
+   "source": "github:AppImageCommunity/pkg2appimage"
   },
   {
    "name": "pkger-g",
@@ -36072,6 +36773,11 @@
    "source": "github:podsteer/podsteer"
   },
   {
+   "name": "podtekst",
+   "description": "Local meeting recording and AI transcription on Rust + Tauri: GigaAM-v3, Whisper, Silero VAD…",
+   "source": "github:guest363/podtekst"
+  },
+  {
    "name": "poe-campaign-copilot",
    "description": "A transparent, passive overlay for Path of Exile 1 campaign leveling (Acts",
    "source": "github:andrewli8/poe-campaign-copilot"
@@ -36357,11 +37063,6 @@
    "source": "github:black-sliver/PopTracker"
   },
   {
-   "name": "poracode",
-   "description": "One window for all your AI coding agents. Run Claude, Codex, OpenCode, Gemini, Antigravity…",
-   "source": "github:porabuild/poracode"
-  },
-  {
    "name": "porchlight",
    "description": "YTubic Plus: a fast YouTube Music desktop client with radio mixes and offline downloads. Community…",
    "source": "github:homefronts/porchlight"
@@ -36602,11 +37303,6 @@
    "source": "github:taovc/pr-cockpit"
   },
   {
-   "name": "practice-rack",
-   "description": "Free Community Edition standalone amp sim and guitar effects rack with a local signal chain…",
-   "source": "github:hannes-wan/practice-rack-official"
-  },
-  {
    "name": "pragma",
    "description": "A lightweight, AI-native desktop IDE",
    "source": "github:NiklasTech/pragma"
@@ -36728,7 +37424,7 @@
   },
   {
    "name": "prism-desktop",
-   "description": "A customizable desktop dashboard for Home Assistant.",
+   "description": "Home Assistant Tray Application",
    "source": "github:lasselian/prism-desktop"
   },
   {
@@ -37122,24 +37818,9 @@
    "source": "github:NathanNeurotic/PS2-Servers"
   },
   {
-   "name": "ps3-game-scraper",
-   "description": "Browse, search, and download PS3 games with cover art, multiple download mirrors, and a…",
-   "source": "github:nookieai/ps3-game-scraper"
-  },
-  {
-   "name": "ps4-game-scraper",
-   "description": "Browse, search, and download PS4 games with cover art, multiple download mirrors, and a…",
-   "source": "github:nookieai/ps4-game-scraper"
-  },
-  {
    "name": "ps5-ffpfs-cli",
    "description": "A cross-platform CLI and GUI tool to pack and build PS5 homebrew images in the .ffpfsc container…",
    "source": "github:bizkut/ps5-ffpfs-cli"
-  },
-  {
-   "name": "ps5-game-scraper",
-   "description": "Browse, search, and download PS5 games with cover art, multiple download mirrors, and a…",
-   "source": "github:nookieai/ps5-game-scraper"
   },
   {
    "name": "ps5-image-forge",
@@ -37183,13 +37864,8 @@
   },
   {
    "name": "psiche",
-   "description": "A Markdown and Git writing tool for novelists. Every draft kept, every chapter restorable, every…",
+   "description": "Write books in Markdown, with their history in Git",
    "source": "github:davide-truzzi/psiche"
-  },
-  {
-   "name": "psp-game-scraper",
-   "description": "Browse, search, and download PSP games with cover art, multiple download mirrors, and a…",
-   "source": "github:nookieai/psp-game-scraper"
   },
   {
    "name": "psstpsst",
@@ -37596,8 +38272,8 @@
   },
   {
    "name": "qenna-writer",
-   "description": "Qenna Writer - A free and open software for writing novels and screenplays, packed with tools for…",
-   "source": "github:pedrovskigg/qenna-writer"
+   "description": "Write books, build worlds, map stories",
+   "source": "github:Pedrovskigg/qenna-writer"
   },
   {
    "name": "qeth",
@@ -37946,8 +38622,8 @@
   },
   {
    "name": "quartz",
-   "description": "A free and open-source alternative to Obsidian. Local Markdown notes, graph, canvas, Bases, and…",
-   "source": "github:quartz-maker/quartz"
+   "description": "Quartz — a free, open-source knowledge base for Markdown vaults",
+   "source": "github:Quartz-Maker/Quartz"
   },
   {
    "name": "quaternion",
@@ -38198,6 +38874,11 @@
    "name": "qview",
    "description": "<p>qView is a Qt image viewer designed with minimalism and usability in mind. It is designed to…",
    "source": "github:jurplel/qView"
+  },
+  {
+   "name": "qwarks-awakening",
+   "description": "Build and play your own Ratchet & Clank games",
+   "source": "github:undecuple/qwarks-awakening"
   },
   {
    "name": "qwen-studio",
@@ -39005,6 +39686,11 @@
    "source": "github:rends-east/reemoat"
   },
   {
+   "name": "reemu",
+   "description": "ReEmu — shell desktop (Tauri v2)",
+   "source": "github:Kluis6/reemu"
+  },
+  {
    "name": "reetched",
    "description": "Open-source 3D texture painter for Windows, macOS and Linux. Paint, bake mesh maps and texture…",
    "source": "github:redactional/reetched"
@@ -39223,6 +39909,11 @@
    "name": "rendertune",
    "description": "Electron app that uses ffmpeg to combine audio.+image files into video files.",
    "source": "github:MartinBarker/RenderTune"
+  },
+  {
+   "name": "rendu",
+   "description": "Lightweight desktop Markdown viewer",
+   "source": "github:kashioka/Rendu"
   },
   {
    "name": "renegadecmm",
@@ -39545,6 +40236,11 @@
    "source": "github:rexadb/rexadb"
   },
   {
+   "name": "rexia",
+   "description": "GPUI Rex client for Linux..",
+   "source": "github:hackrdotsh/rexia"
+  },
+  {
    "name": "rexpo-debugger",
    "description": "Flipper-like network inspector for Expo/React Native apps",
    "source": "github:omeremreelmali/rexpo-debugger"
@@ -39635,14 +40331,14 @@
    "source": "github:ridereceipts/ridereceipts"
   },
   {
-   "name": "ridge-racer-type-4",
-   "description": "Native PC port of Ridge Racer Type 4 (PS1), built on the matching decompilation and PsyZ..",
-   "source": "github:khasinski/ridge-racer-type-4-pc"
-  },
-  {
    "name": "ridgeracer4recomp",
    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D…",
    "source": "github:omegakatana92/ridgeracer4recomp"
+  },
+  {
+   "name": "riflay",
+   "description": "Multiplatform Youtube Music Client..",
+   "source": "github:araryarch67/riflay"
   },
   {
    "name": "rift",
@@ -39718,11 +40414,6 @@
    "name": "rimworld-go",
    "description": "Keep a small colony alive through one bad season after another",
    "source": "github:arxdsilva/rimworld-go"
-  },
-  {
-   "name": "rimworld-mod-manager",
-   "description": "🎮 A fast & lightweight mod manager for RimWorld — built with Rust + React. 🤖 AI crash analyzer…",
-   "source": "github:khoyga007/rimworld-mod-manager"
   },
   {
    "name": "ring-signature",
@@ -40070,6 +40761,11 @@
    "source": "github:gminustwo/RondoRecomp"
   },
   {
+   "name": "rongxinai",
+   "description": "Open-source desktop AI agent: built-in free model, local GGUF models via llama.cpp, dispatch tasks…",
+   "source": "github:rongxinzy/rongxinai"
+  },
+  {
    "name": "rongyou",
    "description": "Electron app for RongYou (融优学堂) course automation",
    "source": "github:bit-admin/RongYou"
@@ -40240,9 +40936,9 @@
    "source": "github:BlueBrain/RTNeuron"
   },
   {
-   "name": "rtsp-inspector",
-   "description": "Free Community Edition RTSP stream tester and diagnostic tool for RTSP/RTP/RTCP/H.264 evidence…",
-   "source": "github:hannes-wan/rtsp-inspector-official"
+   "name": "rtx-fg-manager",
+   "description": "Configure NVIDIA frame generation per game",
+   "source": "github:pandaligx/RTX-FG-Manager"
   },
   {
    "name": "ruach-studio",
@@ -40723,6 +41419,11 @@
    "name": "sas",
    "description": "Tool to sandbox AppImages with bubblewrap easily.",
    "source": "github:Samueru-sama/simple-appimage-sandbox"
+  },
+  {
+   "name": "sas-mas-scorer",
+   "description": "SAS Micro Analytic Score Module Scorer Application",
+   "source": "github:sassoftware/sas-mas-scorer"
   },
   {
    "name": "sat",
@@ -41366,11 +42067,11 @@
   },
   {
    "name": "sepio",
-   "description": "Multi-AI collaboration desktop application: Claude Code, Codex, Gemini, DeepSeek, etc. discuss…",
+   "description": "多 AI 协作桌面应用：Claude Code、Codex、Gemini、DeepSeek 等在同一个空间里讨论、分工，一起修改同一个文件夹，可导入其他 AI 软件里的对话接着做",
    "source": "github:xxxpixel-x/sepio"
   },
   {
-   "name": "sequence",
+   "name": "sequence-arch-tool",
    "description": "Sequence",
    "source": "github:naidx0/sequence-arch-tool"
   },
@@ -41495,11 +42196,6 @@
    "source": "github:estruyf/seshboard"
   },
   {
-   "name": "session-craft",
-   "description": "Free Community Edition music practice app and stem separation workstation for private local songs…",
-   "source": "github:hannes-wan/session-craft-official"
-  },
-  {
    "name": "session-desktop",
    "description": "Onion routing based messenger.",
    "source": "github:session-foundation/session-desktop"
@@ -41588,6 +42284,11 @@
    "name": "sha-print",
    "description": "The Simplest & Most Reliable LAN, Cross-VLAN Virtual Printer Sharing Solution for Windows.",
    "source": "github:ardli-firman/sha-print"
+  },
+  {
+   "name": "shadetube",
+   "description": "Native Windows music player: your Spotify library, played from YouTube. No ads, no Premium. C++…",
+   "source": "github:shadesofdeath/shadetube"
   },
   {
    "name": "shadow-of-the-beast",
@@ -41835,6 +42536,11 @@
    "note": "resolve manually: AM shog-ai/shoggoth; AppImageHub yudhanjaya/Shoggoth"
   },
   {
+   "name": "shonenx",
+   "description": "A modern Flutter application for media discovery, tracking, and streaming. Featuring seamless…",
+   "source": "github:roshancodespace/shonenx"
+  },
+  {
    "name": "shoopdaloop",
    "description": "A (live) looping application with DAW elements.",
    "source": "github:SanderVocke/shoopdaloop"
@@ -42045,6 +42751,11 @@
    "source": "github:al01cn/sillytavern-launcher"
   },
   {
+   "name": "silux",
+   "description": "Qué hardware tienes y qué está haciendo ahora mismo",
+   "source": "github:rcv11x/silux"
+  },
+  {
    "name": "silverkey",
    "description": "The best Qt Application Ever",
    "source": "github:metacoma/silverkey"
@@ -42097,6 +42808,11 @@
    "name": "simple-scan",
    "description": "Make a digital copy of your photos and documents. Simple scanning utility for the GNOME desktop…",
    "note": "resolve manually: REPLACETHIS; repackager github:ivan-hc/GNOME3-appimages"
+  },
+  {
+   "name": "simple-shot",
+   "description": "Simple Shot — screen capture, upload, and product photos for PrestaShop, OpenCart, and WooCommerce",
+   "source": "github:prybytkow/simple-shot"
   },
   {
    "name": "simple-timer",
@@ -42504,11 +43220,6 @@
    "source": "github:tsapz/skylanderscoreoflight"
   },
   {
-   "name": "skylerx",
-   "description": "Cross-platform desktop database management tool (Navicat, DBeaver alternative), built with…",
-   "source": "github:duhbbx/skylerx"
-  },
-  {
    "name": "skylight-wallet",
    "description": "A modern, open-source, and self-custody Monero light-wallet built with Flutter.",
    "source": "github:magicgrants/skylight-wallet"
@@ -42542,6 +43253,11 @@
    "name": "slacktronic",
    "description": "Connect your Slack workspace to Arduino",
    "source": "github:migmartri/slacktronic"
+  },
+  {
+   "name": "slam",
+   "description": "Stable Lazer Always Mythical — standalone osu!standard client in Rust..",
+   "source": "github:sheynor43/slam"
   },
   {
    "name": "slamforge",
@@ -42738,6 +43454,11 @@
    "source": "github:Subsurface-divelog/subsurface"
   },
   {
+   "name": "smurg",
+   "description": "Real-Time Multi-User & Multi-Agent Workspace: Share your project folders with teammates to co-edit…",
+   "source": "github:gclinian/smurg"
+  },
+  {
    "name": "smuview",
    "description": "A Qt based source measure unit GUI for sigrok.",
    "source": "github:knarfS/smuview"
@@ -42918,9 +43639,9 @@
    "source": "github:socnetv/app"
   },
   {
-   "name": "socorin",
-   "description": "Lightweight open-source screenshot, annotation and screen recording tool for macOS, Windows and…",
-   "source": "github:huystr/socorin"
+   "name": "sodiumpet",
+   "description": "A Live2D desktop favorite running on the Windows desktop: chemical element anthropomorphic world…",
+   "source": "github:tian-xiari/sodiumpet"
   },
   {
    "name": "soft-db",
@@ -43213,6 +43934,11 @@
    "source": "github:CoatiSoftware/Sourcetrail"
   },
   {
+   "name": "sous-chef",
+   "description": "Sous Chef: a local, agent-driven video editor for screen-recorded YouTube videos.",
+   "source": "github:tonbistudio/sous-chef"
+  },
+  {
    "name": "sozi",
    "description": "A \"zooming\" presentation editor.",
    "source": "github:sozi-projects/Sozi"
@@ -43353,6 +44079,11 @@
    "source": "github:umairinayat/specter-ai"
   },
   {
+   "name": "spectra",
+   "description": "GPU-accelerated plotting for C++, Python and Rust. 2D, 3D and live data, rendered with Vulkan..",
+   "source": "github:danlil240/spectra"
+  },
+  {
    "name": "spectra-pdf",
    "description": "<p>Spectra PDF views, edits, annotates, fills, signs, converts, compares       and redacts PDF…",
    "source": "github:jasonulbright/Spectra-PDF"
@@ -43376,11 +44107,6 @@
    "name": "speechfony",
    "description": "Speechfony is a local-first desktop app that reads your PDFs aloud and turns them into audiobooks…",
    "source": "github:pguso/speechfony"
-  },
-  {
-   "name": "speed-dreams",
-   "description": "A Torcs fork, 3d motorsport simulation and race cars game.",
-   "note": "resolve manually: https://www.speed-dreams.net"
   },
   {
    "name": "speedcrunch",
@@ -43468,6 +44194,11 @@
    "source": "github:Chrisl252/spiresofazeroth"
   },
   {
+   "name": "spirited-drive",
+   "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an…",
+   "source": "github:bytesnrust/spirited-drive"
+  },
+  {
    "name": "spiritstream",
    "description": "Guerrilla Live Streaming App: Deplatform & own your brand.",
    "source": "github:scopecreep-zip/spiritstream"
@@ -43484,8 +44215,8 @@
   },
   {
    "name": "splatcraft",
-   "description": "Cross-platform Gaussian Splatting studio: drop photos/videos, align, train with live preview…",
-   "source": "github:fabianfreund/splatcraft"
+   "description": "Cross-platform Gaussian Splatting studio",
+   "source": "github:fabianfreund/SplatCraft"
   },
   {
    "name": "splatpc-splatoon",
@@ -43673,6 +44404,11 @@
    "source": "github:jmanuelcorral/squadcenter"
   },
   {
+   "name": "squadron",
+   "description": "Drive several Claude Code agents side by side..",
+   "source": "github:akki-team/squadron"
+  },
+  {
    "name": "squirrel-disk",
    "description": "See what's using your disk space and clean it up",
    "source": "github:adileo/squirreldisk"
@@ -43769,8 +44505,8 @@
   },
   {
    "name": "sshspan",
-   "description": "Cross-platform SSH key manager for the desktop.",
-   "source": "github:agsq11/sshspan"
+   "description": "SSH Key Manager - Cross-platform SSH key management with Bitwarden sync",
+   "source": "github:AGSQ11/SSHSpan"
   },
   {
    "name": "sslax-nms",
@@ -44104,8 +44840,8 @@
   },
   {
    "name": "stellarvisor",
-   "description": "A light, offline reader and editor for everyday files: PDF (edit text, highlight, sign), Word…",
-   "source": "github:estebanarosemena/stellarvisor"
+   "description": "A very light reader and editor for your files",
+   "source": "github:estebanarosemena/StellarVisor"
   },
   {
    "name": "stelliberty",
@@ -44263,6 +44999,11 @@
    "source": "github:wonderunit/storyboarder"
   },
   {
+   "name": "storybook",
+   "description": "A Nintendo Switch game, recompiled for PC from your own dump",
+   "source": "github:Zexyen/storybook"
+  },
+  {
    "name": "storymoss",
    "description": "🌿 StoryMoss (草moss) — AI directed novel creation system. Desktop writing software driven by…",
    "source": "github:91zgaoge/storymoss"
@@ -44364,7 +45105,7 @@
   },
   {
    "name": "streamhub",
-   "description": "Desktop shell for the official streaming sites, including Netflix, Prime Video, Disney+, YouTube…",
+   "description": "A desktop wrapper that hosts the official streaming websites (Netflix, Prime Video, Disney+, Max…",
    "source": "github:pl0xuee/StreamHub"
   },
   {
@@ -44419,7 +45160,7 @@
   },
   {
    "name": "strideterm",
-   "description": "StrIDEterm organizes your shells, AI coding agents, code reviews, Docker, and Git into workspaces…",
+   "description": "Multi-workspace terminal app for developers with Docker, Git, remote access, and plugin support",
    "source": "github:jstradej/strideterm"
   },
   {
@@ -44598,6 +45339,11 @@
    "source": "github:maxrd2/subtitlecomposer"
   },
   {
+   "name": "subtitle-generator-ai",
+   "description": "Free, offline AI subtitle generator for Windows, macOS & Linux. Powered by OpenAI Whisper with GPU…",
+   "source": "github:inborastudio/subtitle-generator-ai"
+  },
+  {
    "name": "subtitler",
    "description": "Quickly download subtitles.",
    "source": "github:s8sachin/subtitler"
@@ -44736,6 +45482,11 @@
    "name": "superbacked",
    "description": "Don’t lose your secrets. A secret management platform used to back up and pass on sensitive data…",
    "source": "github:superbacked/superbacked"
+  },
+  {
+   "name": "superblock",
+   "description": "Fast disk space analytics for Windows",
+   "source": "github:AmmarKeon/superblock"
   },
   {
    "name": "superbomberman5snesrecomp",
@@ -44948,6 +45699,11 @@
    "source": "github:Ferase/SwampSwap"
   },
   {
+   "name": "swarmai",
+   "description": "One brain, many hands: a self-evolving Agent OS. Domain knowledge (Brains) drives the work, it…",
+   "source": "github:xg-gh-25/swarmai"
+  },
+  {
    "name": "swarmclaw",
    "description": "Open-source self-hosted AI agent runtime and multi-agent framework for autonomous agent swarms…",
    "source": "github:swarmclawai/swarmclaw"
@@ -45011,11 +45767,6 @@
    "name": "switch-frame-tap",
    "description": "Watch and record your Switch, streamed over USB or the network",
    "source": "github:TomasUribe/switch-frame-tap"
-  },
-  {
-   "name": "switch-game-scraper",
-   "description": "Browse, search, and download Nintendo Switch games with cover art, multiple download mirrors, and…",
-   "source": "github:nookieai/switch-game-scraper"
   },
   {
    "name": "switch-plus-plus",
@@ -45468,6 +46219,11 @@
    "source": "github:sertimberrners-lee/talkis"
   },
   {
+   "name": "talktoai-code",
+   "description": "Local-first AI coding studio",
+   "source": "github:ResearchForumOnline/TalkToAi-Code"
+  },
+  {
    "name": "tallybook.yml",
    "description": "Financial Ledger App",
    "source": "github:DOCKPORT/TallyBook"
@@ -45844,8 +46600,8 @@
   },
   {
    "name": "tera-recomp",
-   "description": "Pokemon scarlet native port..",
-   "source": "github:tukidev-lgtm/tera-recomp"
+   "description": "Builds Pokemon Scarlet or Violet for this PC from your own game files",
+   "source": "github:tukidev-lgtm/Tera-recomp"
   },
   {
    "name": "terabox",
@@ -45878,9 +46634,14 @@
    "source": "github:daveymason/Termalime"
   },
   {
+   "name": "termalin",
+   "description": "<p>Termalin is a cross-platform SSH client that keeps terminals, files and       credentials in…",
+   "source": "github:termalinapp/termalin"
+  },
+  {
    "name": "termalith",
-   "description": "Free, open-source remote administration app for macOS, Windows and Linux: SSH, Mosh…",
-   "source": "github:mehaskari/termalith"
+   "description": "Termalith desktop shell (Tauri boundary only",
+   "source": "github:mehaskari/Termalith"
   },
   {
    "name": "termex",
@@ -46103,11 +46864,6 @@
    "source": "github:CacinieP/TeXada-the-Math-Agent"
   },
   {
-   "name": "texmacs",
-   "description": "Free scientific text editor, inspired by TeX and GNU Emacs.",
-   "note": "resolve manually: https://download.opensuse.org/repositories/home:/slowphil:"
-  },
-  {
    "name": "texodus",
    "description": "Texodus is a modern, fast, small, and beautiful Markdown viewer and editor.",
    "source": "github:w512/texodus"
@@ -46179,7 +46935,7 @@
   },
   {
    "name": "th08-rs",
-   "description": "Clean-room Rust reimplementation of Touhou 8: Imperishable Night (Windows, Linux, android…",
+   "description": "Clean-room reimplementation of Touhou 8: Imperishable Night (needs your own copy of the game)",
    "source": "github:kauri-off/th08-rs"
   },
   {
@@ -46547,6 +47303,11 @@
    "source": "github:paologiua/tilde"
   },
   {
+   "name": "tilecast",
+   "description": "Tilecast Player for Linux kiosk devices",
+   "source": "github:gbyo/tilecast"
+  },
+  {
    "name": "tiled",
    "description": "Tile map editor",
    "source": "github:bjorn/tiled"
@@ -46755,11 +47516,6 @@
    "name": "tocky-voice",
    "description": "Don't type. Just talk - type less and confide in your voice.",
    "source": "github:dangngocbinh/tocky-voice"
-  },
-  {
-   "name": "todesktop",
-   "description": "Take your web app codebase and transform it into a cross platform desktop app with native…",
-   "note": "resolve manually: https://www.todesktop.com"
   },
   {
    "name": "todo-bash",
@@ -47102,6 +47858,11 @@
    "source": "github:freekode/tp2intervals"
   },
   {
+   "name": "tpdf",
+   "description": "<p>Open PDF documents, annotate pages, fill in forms and save your changes.     Text recognition…",
+   "source": "github:tstone-1/tpdf"
+  },
+  {
    "name": "tpf2-multiplayer",
    "description": "Transport Fever 2 multiplayer mod: several players build one shared world at the same time. Free…",
    "source": "github:silver2127/tpf2-multiplayer"
@@ -47343,8 +48104,8 @@
   },
   {
    "name": "trilium",
-   "description": "Build your personal knowledge base with Trilium Notes.",
-   "source": "github:TriliumNext/Trilium"
+   "description": "Build your personal knowledge base with Trilium Notes",
+   "note": "resolve manually: AM TriliumNext/Trilium; AppImageHub zadam/trilium"
   },
   {
    "name": "trim",
@@ -47422,11 +48183,6 @@
    "source": "github:rozx/tsukuyomi"
   },
   {
-   "name": "tsumugi",
-   "description": "Misskey client for advanced users.",
-   "source": "github:onodai145/tsumugi"
-  },
-  {
    "name": "tt",
    "description": "Simple Time Tracker",
    "source": "github:pm98zz-c/tT"
@@ -47475,6 +48231,11 @@
    "name": "tubeglass",
    "description": "A desktop client for YouTube, YouTube Music and podcasts — no account, no API key, no ads.",
    "source": "github:flawlesscode254/tubeglass"
+  },
+  {
+   "name": "tubehaus",
+   "description": "Private YouTube client: no Google account, no ads, no tracking",
+   "source": "github:biolend83/tubehaus"
   },
   {
    "name": "tucano",
@@ -47707,6 +48468,11 @@
    "source": "github:kitarasenka/twig"
   },
   {
+   "name": "twimshelf",
+   "description": "Save X posts and media to your own devices..",
+   "source": "github:xgwytwgdyu/twimshelf"
+  },
+  {
    "name": "twindesk",
    "description": "TwinDesk for Linux: share mouse, keyboard, clipboard, files, sound and screens with a Mac, a PC or…",
    "source": "github:InukaAsith/TwinDesk"
@@ -47827,6 +48593,11 @@
    "source": "github:tuya/tyutool"
   },
   {
+   "name": "tz-ps-conductor",
+   "description": "PyPSA Based Scenario Model.",
+   "source": "github:transition-zero/tz-ps-conductor"
+  },
+  {
    "name": "u-download",
    "description": "Fast, cross-platform YouTube downloader with GUI.",
    "source": "github:okwareddevnest/u-download"
@@ -47873,6 +48644,11 @@
    "source": "github:manguonmocom/ubuntu-macos-theme"
   },
   {
+   "name": "uc2",
+   "description": "Launcher for the UC2 native static recompilation",
+   "source": "github:linuxopt/uc2-linux"
+  },
+  {
    "name": "udcalc",
    "description": "<p>A clone of the Calculator that comes with macOS, ported to GNUstep.</p> <ul>   <li>Basic…",
    "source": "github:ashalkhakov/UDCalc"
@@ -47903,6 +48679,11 @@
    "source": "github:monscriser/ufc3mons"
   },
   {
+   "name": "ugurugu",
+   "description": "Ugurugu 3 3.8.1",
+   "source": "github:nyabi-gh/Ugurugu"
+  },
+  {
    "name": "uhk.agent",
    "description": "Agent is the configuration application of the Ultimate Hacking Keyboard.",
    "source": "github:UltimateHackingKeyboard/agent"
@@ -47926,6 +48707,11 @@
    "name": "ultimate-discord-selfbot",
    "description": "A security bot tool that helps manage your profiles privacy.",
    "source": "github:tourit-nl/ultimate-discord-selfbot"
+  },
+  {
+   "name": "ultimate-file-manager-pro",
+   "description": "Ultimate File Manager Pro..",
+   "source": "github:kilowatch/ultimate-file-manager-pro"
   },
   {
    "name": "ultimate-nag52-config-app",
@@ -48161,6 +48947,11 @@
    "name": "unityhub",
    "description": "Unofficial. Management tool for Unity Editor installations, templates, and projects.",
    "source": "github:pkgforge-dev/unityhub-appimage"
+  },
+  {
+   "name": "unityversioncontrol",
+   "description": "A modern desktop client for Unity Version Control, powered by the cm CLI.",
+   "source": "github:Unity-Technologies/uvcs-desktop-client"
   },
   {
    "name": "universal-session-viewer",
@@ -48443,6 +49234,11 @@
    "source": "github:vailabel/vailabel-studio"
   },
   {
+   "name": "vajra",
+   "description": "Asura's Wrath PS3 static recompilation..",
+   "source": "github:redgrave961/vajra"
+  },
+  {
    "name": "valen",
    "description": "A music player for Spotify, YouTube Music and SoundCloud",
    "source": "github:dodo986/valen"
@@ -48674,8 +49470,8 @@
   },
   {
    "name": "velashell",
-   "description": "Cross-platform SSH/SFTP/FTP terminal client with its own VT engine, draggable split workspace…",
-   "source": "github:joesdu/velashell"
+   "description": "<p>VelaShell is a cross-platform terminal client for sysadmins and developers, built on .NET and…",
+   "source": "github:joesdu/VelaShell"
   },
   {
    "name": "veld",
@@ -49138,6 +49934,11 @@
    "source": "github:k4yt3x/video2x"
   },
   {
+   "name": "videocull",
+   "description": "High-performance video culling tool for managing large video collections",
+   "source": "github:StippieDot/VideoCull"
+  },
+  {
    "name": "videojanai",
    "description": "Upscale videos with ONNX models on NVIDIA TensorRT",
    "source": "github:the-database/VideoJaNai"
@@ -49428,11 +50229,6 @@
    "source": "github:Loafer19/vivi"
   },
   {
-   "name": "vivi-music-de",
-   "description": "Expressive YouTube Music client for desktop",
-   "source": "github:PiBOH/vivi-music-de"
-  },
-  {
    "name": "vivifylive",
    "description": "Realtime AI face swap, virtual try-on and restyle (official AppImage) / https://vivify.video",
    "note": "resolve manually: https://vivify.video"
@@ -49656,6 +50452,11 @@
    "name": "voidstrap",
    "description": "<p>Voidstrap is an open source Roblox launcher for Linux. It installs and launches Roblox through…",
    "source": "github:KloBraticc/Voidstrap"
+  },
+  {
+   "name": "voidwriter",
+   "description": "A local-first, distraction-free desktop writer for Markdown and plain text. Built with Rust…",
+   "source": "github:deminimis/voidwriter"
   },
   {
    "name": "vokoscreenng",
@@ -49936,6 +50737,11 @@
    "name": "vypresschat",
    "description": "Unofficial. VypressChat. A local network chat application for communicating with other users on a…",
    "source": "github:pkgforge-dev/vypresschat-appimage"
+  },
+  {
+   "name": "vzor",
+   "description": "Vzor: unofficial kinogo-films.vip client for iOS, Android, macOS, Windows and Linux. Catalog, mpv…",
+   "source": "github:nanomolydev/vzor"
   },
   {
    "name": "vzt-flow",
@@ -50323,6 +51129,11 @@
    "source": "github:a-kirami/webgal-craft"
   },
   {
+   "name": "webhtv-pc",
+   "description": "WebHTV PC is a desktop player based on Flutter, targeting PC users who use mouse and keyboard…",
+   "source": "github:silent1566/webhtv-pc"
+  },
+  {
    "name": "webkitty",
    "description": "Local web development IDE.",
    "source": "github:yikuansun/webkitty"
@@ -50431,6 +51242,11 @@
    "name": "werkfab",
    "description": "WerkFab CAD/CAM – design and CNC machining, offline",
    "source": "github:vbleich-lab/WerkFab"
+  },
+  {
+   "name": "werkterm",
+   "description": "Terminal and SSH client for Linux and Windows with SFTP browser, editor, tunnels, MultiExec and…",
+   "source": "github:werklade/werkterm"
   },
   {
    "name": "wesoforge",
@@ -50651,11 +51467,6 @@
    "name": "whitenoise",
    "description": "White Noise Linux is a desktop client for Marmot, which runs MLS group encryption over Nostr…",
    "source": "github:marmot-protocol/whitenoise-linux"
-  },
-  {
-   "name": "whiteoutflakes",
-   "description": "A Rendering Service for differentz Blizzard Entertainment Games assets: WoW, Wc3, Sc2 and D3.",
-   "source": "github:fernandos27/whiteoutflakes"
   },
   {
    "name": "whitevpn-desktop",
@@ -50958,11 +51769,6 @@
    "source": "github:zexyen/witch-time"
   },
   {
-   "name": "witnote",
-   "description": "WitNote is a privacy-focused local note-taking app with built-in AI assistant",
-   "source": "github:hooosberg/WitNote"
-  },
-  {
    "name": "wives",
    "description": "A beautiful, modern & feature-rich Terminal Emulator.",
    "source": "github:KRTirtho/wives"
@@ -51163,6 +51969,11 @@
    "source": "github:rcaelers/workrave"
   },
   {
+   "name": "workstudio",
+   "description": "WorkStudio desktop application",
+   "source": "github:Work-Agent/WorkStudio"
+  },
+  {
    "name": "worktree-manager",
    "description": "A simple GUI to manage Git Worktrees. Visual Git Worktree manager for parallel branch development…",
    "source": "github:guoyongchang/worktree-manager"
@@ -51298,6 +52109,11 @@
    "source": "github:ZhengXieGang/WriterStudio"
   },
   {
+   "name": "wrong-notebook",
+   "description": "AI-powered smart mistake notebook: Features include photo-based problem recognition, solutions…",
+   "source": "github:margrop/wrong-notebook"
+  },
+  {
    "name": "wrzdj",
    "description": "A song requester app with web dashboard, guest-facing kiosk, and automatic track detection…",
    "source": "github:thewrz/wrzdj"
@@ -51331,6 +52147,11 @@
    "name": "wsrx",
    "description": "Controlled TCP-over-WebSocket forwarding tunnel.",
    "source": "github:XDSEC/WebSocketReflectorX"
+  },
+  {
+   "name": "wt-plotter",
+   "description": "GUI tool to read War Thunder replays and plot ground matches..",
+   "source": "github:sgambe33/wt-plotter"
   },
   {
    "name": "wt-skin-manager",
@@ -52053,6 +52874,11 @@
    "source": "github:ANadig/YellowFruit"
   },
   {
+   "name": "yeraznotes",
+   "description": "Your notes as a map, kept in your own GitHub repositories.",
+   "source": "github:Alessandro-Schmidt/YerazNotes"
+  },
+  {
    "name": "yesplaymusic",
    "description": "A third party music player for Netease Music",
    "source": "github:qier222/YesPlayMusic"
@@ -52139,7 +52965,7 @@
   },
   {
    "name": "yoink",
-   "description": "Local desktop app for downloading high-fidelity video and audio — yt-dlp powered, ffmpeg bundled…",
+   "description": "Download high-fidelity video and audio",
    "source": "github:ayozetr/yoink-app"
   },
   {
@@ -52328,6 +53154,11 @@
    "source": "github:aandrew-me/ytDownloader"
   },
   {
+   "name": "ytm-rs",
+   "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron…",
+   "source": "github:grapedjuice/ytm-rs"
+  },
+  {
    "name": "ytmdesktop",
    "description": "A Desktop App for YouTube Music.",
    "source": "github:ytmdesktop/ytmdesktop"
@@ -52429,7 +53260,7 @@
   },
   {
    "name": "zalos",
-   "description": "A high-performance, ultra-lightweight native Zalo desktop client for Linux..",
+   "description": "<p>Zalos is an open-source, ultra-lightweight native Linux messaging client for Zalo built with…",
    "source": "github:cpfriend1721994/zalos"
   },
   {
@@ -52678,11 +53509,6 @@
    "source": "github:reggiesoft-labs/zerog"
   },
   {
-   "name": "zeronet",
-   "description": "Performance, Speed, and Freedom in your hands.",
-   "source": "github:zeghostwriter/ZeroNet"
-  },
-  {
    "name": "zerotier-qt",
    "description": "A Qt front-end for ZeroTier on Linux.",
    "source": "github:damglador/zerotier-qt"
@@ -52691,11 +53517,6 @@
    "name": "zerowhats",
    "description": "ZeroWhats — WhatsApp desktop client built with Tauri.",
    "source": "github:zaujulio/zerowhats"
-  },
-  {
-   "name": "zervo",
-   "description": "A calm, workspace-oriented browser built on the Servo engine.",
-   "source": "github:goddv/zervo"
   },
   {
    "name": "zettleagent",
@@ -52869,8 +53690,8 @@
   },
   {
    "name": "zonith",
-   "description": "Zonith: a native Windows and Linux recompilation of Tears of the Kingdom, aiming for a stable 60…",
-   "source": "github:dittobyte/zonith"
+   "description": "Builds Tears of the Kingdom for this PC from your own game files",
+   "source": "github:Dittobyte/Zonith"
   },
   {
    "name": "zoo-design-studio",
@@ -52934,8 +53755,8 @@
   },
   {
    "name": "zumibot",
-   "description": "ZumiBot is a free, self-hosted chat app for your Claude Code agents: talk to one, or put several…",
-   "source": "github:mhdaljuboori/zumibot"
+   "description": "Manage Claude Code agents and chat with them",
+   "source": "github:MhdAljuboori/ZumiBot"
   },
   {
    "name": "zune-explorer",
