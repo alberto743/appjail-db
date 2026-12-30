@@ -1,7 +1,7 @@
 [project]
 name = "appjail-db"
-version = "0.2.0"
-description = "Weekly appjail-catalog built from the ivan-hc/AM AppImage index"
+version = "0.3.0"
+description = "Weekly appjail-catalog of AppImages, built from the ivan-hc/AM index merged with the AppImageHub feed"
 requires-python = ">=3.12"
 license = "MPL-2.0"
 dependencies = []  # standard library only, by design
@@ -20,6 +20,5 @@ select = ["E4", "E7", "E9", "F", "I", "PL", "SIM", "UP", "B"]
 ignore = ["PLR2004", "PLR0911", "PLR0912", "PLR0913", "PLR0915", "PLW1510"]
 
 [tool.ruff.lint.per-file-ignores]
-# Bidirectional overrides and control characters are handled here on purpose.
-"src/appjail_db/textsafe.py" = ["PLE2502"]
+# Bidirectional overrides are test data here.
 "tests/test_textsafe.py" = ["PLE2502"]
