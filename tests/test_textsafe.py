@@ -6,6 +6,12 @@ import pytest
 from appjail_db import textsafe
 
 
+def test_text_as_long_as_the_limit_is_kept_whole_and_longer_text_is_cut_to_it():
+    assert textsafe.clean("x" * 20, 20) == "x" * 20
+    assert textsafe.clean("x" * 21, 20) == "x" * 19 + "…"
+    assert textsafe.clean("x" * 5000, None) == "x" * 5000
+
+
 def test_plain_text_untouched():
     assert textsafe.clean("Drum machine — C11 audio engine") == "Drum machine — C11 audio engine"
 
@@ -41,3 +47,22 @@ def test_truncation():
 
 def test_non_string():
     assert textsafe.clean(None) == "None"
+
+
+def test_clean_drops_zero_width_and_bidi_characters():
+    assert textsafe.clean("a\u200bb\u202ec\u2066d\ufeffe\u061cf") == "abcdef"
+
+
+@pytest.mark.parametrize("raw,expected", [
+    ("x\x9d0;evil title\x07y", "xy"),            # C1 OSC introducer: the payload goes with it
+    ("x\x9d0;evil\x9cy", "xy"),                  # terminated by C1 ST
+    ("x\x90q1;2\x9cy", "xy"),                    # C1 DCS
+    ("a\U000e0041\U000e0042b", "ab"),            # Unicode tag characters hide text
+    ("a­b⠀cㅤd", "abcd"),          # soft hyphen, braille blank, hangul filler
+    ("a￹b￻c", "abc"),                  # interlinear annotation
+    ("a︀b\U000e0100c", "abc"),              # variation selectors that spoof
+    ("❤️", "❤️"),            # emoji presentation selector is kept
+    ("Ünïcödé 日本語 العربية", "Ünïcödé 日本語 العربية"),
+])
+def test_hidden_and_spoofing_characters(raw, expected):
+    assert textsafe.clean(raw) == expected

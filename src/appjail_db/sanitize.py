@@ -1,14 +1,13 @@
 # SPDX-FileCopyrightText: 2026 Alberto P
 # SPDX-License-Identifier: MPL-2.0
 
-"""Strip invisible and formatting characters from the texts of a catalog.
+"""Strip from the texts of a catalog what `textsafe.clean` (a copy of appjail's) lets through.
 
-`textsafe.clean` (a copy of appjail's) removes escape sequences, control characters and bidirectional overrides; this
-goes further, for what is published here: any character of the Unicode categories Cf (format), Zl and Zp (line and
-paragraph separators), Co (private use), Cs and Cn, and the tag block (text a person cannot see but a model reads).
-Zero-width joiner and non-joiner and variation selectors stay: emoji sequences and some scripts need them.
-The categories decide, not a list of code points, so what Unicode adds later is covered. Stripping never fails the
-build; what was stripped is reported.
+`textsafe.clean` removes escape sequences, control characters and the known invisible or spoofing characters; this goes
+further, for what is published here: any character of the Unicode categories Cf (format), Zl and Zp (line and paragraph
+separators), Co (private use), Cs (surrogates) and Cn (unassigned). The categories decide, not a list of code points,
+so what Unicode adds later is covered. A description that is only a copyright notice is dropped. Stripping never fails
+the build; what is stripped or dropped here is reported.
 """
 
 import re
@@ -17,14 +16,13 @@ from collections import Counter
 
 from . import catalog
 
-KEEP = {"‌", "‍", *map(chr, range(0xFE00, 0xFE10))}
 CATEGORIES = {"Cf", "Zl", "Zp", "Co", "Cs", "Cn"}
 FIELDS = ("description", "note")
 NOTICE = re.compile(r"\s*(copyright\b|\(c\)|©)", re.IGNORECASE)
 
 
 def unwanted(ch):
-    return ch not in KEEP and (unicodedata.category(ch) in CATEGORIES or 0xE0000 <= ord(ch) <= 0xE007F)
+    return unicodedata.category(ch) in CATEGORIES
 
 
 def remove(text):

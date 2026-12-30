@@ -3,8 +3,8 @@
 
 """Fetch the two paths of ivan-hc/AM that the catalog needs.
 
-Same hardened, sparse, blobless fetch as appjail's `amsource.fetch`, without the bwrap jail: this runs on an
-ephemeral CI runner (or a throwaway directory), and git is never run on the fetched tree beyond the checkout itself.
+A hardened, sparse, blobless fetch with no sandbox around it: this runs on an ephemeral CI runner (or a throwaway
+directory), and git is never run on the fetched tree beyond the checkout itself.
 """
 
 import os

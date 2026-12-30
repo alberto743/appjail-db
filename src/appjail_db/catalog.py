@@ -123,10 +123,19 @@ class Catalog:
     revision: str = ""  # a commit, a date, a version: whatever tells two states of the catalog apart
 
 
-def _string(value, what, limit, required=False):
+def _text(value, what):
+    """value, a string that can be written as UTF-8 (JSON allows an unpaired surrogate such as \\ud800; UTF-8 does not)."""
     if not isinstance(value, str):
         raise IndexProblem(f"{what} must be a string")
-    cleaned = textsafe.clean(value, limit).strip()
+    try:
+        value.encode("utf-8")
+    except UnicodeEncodeError:
+        raise IndexProblem(f"{what} is not valid text (an unpaired surrogate)") from None
+    return value
+
+
+def _string(value, what, limit, required=False):
+    cleaned = textsafe.clean(_text(value, what), limit).strip()
     if required and not cleaned:
         raise IndexProblem(f"{what} must not be empty")
     return cleaned
@@ -142,7 +151,13 @@ def _app(raw, position):
     name = raw.get("name")
     if not isinstance(name, str) or not NAME_RE.fullmatch(name):
         raise IndexProblem(f"{where}: name must match {NAME_RE.pattern}")
-    source = _string(raw.get("source", ""), f"{where}.source", SOURCE_MAX)
+    # the source is data, not text to show: checked whole, never cut or cleaned into another value
+    source = _text(raw.get("source", ""), f"{where}.source")  # checked as given, before anything is stripped
+    if len(source) > SOURCE_MAX:
+        raise IndexProblem(f"{where} ({name}): the source is longer than {SOURCE_MAX} characters")
+    if textsafe.clean(source, None) != source:
+        raise IndexProblem(f"{where} ({name}): the source contains control characters or escape sequences")
+    source = source.strip(" ")
     if source:
         try:
             source = "{}:{}".format(*parse_source(source))
@@ -154,7 +169,7 @@ def _app(raw, position):
 
 def parse(text):
     """The Catalog in `text` (a JSON document); IndexProblem if it does not follow the format."""
-    if len(text) > MAX_BYTES:
+    if len(text.encode("utf-8")) > MAX_BYTES:
         raise IndexProblem("the catalog is too large")
     try:
         data = json.loads(text)
@@ -197,4 +212,7 @@ def dumps(catalog):
             if getattr(app, key):
                 entry[key] = getattr(app, key)
         apps.append(entry)
-    return json.dumps({**head, "apps": apps}, ensure_ascii=False, indent=1) + "\n"
+    text = json.dumps({**head, "apps": apps}, ensure_ascii=False, indent=1) + "\n"
+    if len(text.encode("utf-8")) > MAX_BYTES:  # the stored form is read back with parse(), which has this limit
+        raise IndexProblem("the catalog is too large once stored (the indented form is larger than the one fetched)")
+    return text

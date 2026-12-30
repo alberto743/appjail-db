@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Alberto P
 # SPDX-License-Identifier: MPL-2.0
 
-"""Convert the two paths of the AM (ivan-hc/AM) tree that appjail reads into a catalog.
+"""Convert the two paths of the AM (ivan-hc/AM) tree that the catalog needs into a catalog.
 
 The tree is untrusted text: the list and the install script of each listed app are read as plain text (a regex finds
-`SITE=`, nothing is evaluated, links are not followed). Copied from appjail's `amsource.py`, minus the jail.
+`SITE=`, nothing is evaluated, links are not followed).
 """
 
 import os
