@@ -34,9 +34,9 @@ jobs:
         with:
           persist-credentials: false
 
-      # Refuses a catalog that is too small or shrinks by more than 10%; leaves the file alone when the apps are unchanged.
+      # Refuses a catalog that is too small or shrinks by more than 10%; leaves the file alone if the apps are unchanged.
       - name: Build the catalog from ivan-hc/AM and AppImageHub
-        run: PYTHONPATH=src python3 -m appjail_db build -o catalog.json --report "$RUNNER_TEMP/owners.txt"
+        run: PYTHONPATH=src python3 -m appjail_db build -o catalog.json --report "$RUNNER_TEMP/report.txt"
 
       # Apps whose source moved to another owner, and texts changed by sanitize.py, are listed in the commit message.
       - name: Commit and push if the catalog changed
@@ -51,9 +51,9 @@ jobs:
           rev=$(python3 -c "import json; print(json.load(open('catalog.json'))['revision'].split()[1][:8])")
           {
             echo "catalog: update from AM $rev and AppImageHub"
-            if [ -s "$RUNNER_TEMP/owners.txt" ]; then
+            if [ -s "$RUNNER_TEMP/report.txt" ]; then
               printf '\nChanges to review (source owner, sanitized texts):\n'
-              cat "$RUNNER_TEMP/owners.txt"
+              cat "$RUNNER_TEMP/report.txt"
             fi
           } > "$RUNNER_TEMP/message.txt"
           git config user.name "github-actions[bot]"

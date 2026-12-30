@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2026 Alberto P
 # SPDX-License-Identifier: MPL-2.0
 
-"""The appjail-catalog format. A copy of appjail's `catalog.py`, kept identical in behaviour so that what is published
+"""The appjail-catalog format. A copy of appjail's `catalog.py`, kept identical in behavior so that what is published
 here is accepted there.
 
 A catalog is one JSON document listing apps and, where known, where they come from: a kind-prefixed `source`
@@ -28,10 +28,8 @@ DESCRIPTION_MAX = 300
 SOURCE_MAX = 2048
 NOTE_MAX = 200
 LABEL_MAX = 300
-
-
-REPO_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]{0,38}/(?!\.{1,2}$)[A-Za-z0-9_.-]{1,100}")
 URL_MAX = 2048
+REPO_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]{0,38}/(?!\.{1,2}$)[A-Za-z0-9_.-]{1,100}")
 
 
 class IndexProblem(Exception):

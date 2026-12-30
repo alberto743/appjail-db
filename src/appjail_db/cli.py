@@ -4,8 +4,8 @@
 """`python -m appjail_db build`: regenerate catalog.json from ivan-hc/AM and AppImageHub (appimage.github.io).
 
 The output is only replaced by a catalog that parses under appjail's own rules and is not suspiciously smaller than
-the one it replaces. Apps whose source moved to a different owner are reported (`--report`), so the weekly commit
-message shows them. When the apps are unchanged the file is left alone, so a new AM commit that touches neither the
+the one it replaces. Apps whose source moved to a different owner, and texts that `sanitize` changed, are reported
+(`--report`), so the weekly commit message shows them. When the apps are unchanged the file is left alone, so a new AM commit that touches neither the
 list nor the scripts makes no diff (and no commit in the weekly workflow).
 """
 
@@ -32,7 +32,7 @@ def load(path):
 
 
 def check(new, old, min_apps):
-    """Refuse a catalog that looks like a broken conversion rather than a real change of AM."""
+    """Refuse a catalog that looks like a broken conversion rather than a real change of the sources."""
     if len(new.apps) < min_apps:
         raise IndexProblem(f"only {len(new.apps)} apps, fewer than the minimum of {min_apps}")
     if old is not None and len(new.apps) < len(old.apps) * (1 - MAX_SHRINK):
@@ -58,9 +58,9 @@ def report_lines(changes):
 
 
 def build(out, tree=None, commit="HEAD", min_apps=MIN_APPS, report=None, *, hub_feed=None):
-    """Write the catalog to out; return "updated" or "unchanged". With report, the owner changes and the characters stripped
-    from texts go there (one per line).
-    With hub_feed (the text of the AppImageHub feed) its apps are merged into AM's."""
+    """Write the catalog to out; return "updated" or "unchanged". With hub_feed (the text of the AppImageHub feed) its
+    apps are merged into AM's. With report, an update writes there the owner changes and what sanitize did, one per
+    line."""
     if tree is not None:
         cat = amsource.convert(tree, commit if commit != "HEAD" else "")
     else:
@@ -96,7 +96,7 @@ def main(argv=None):
     b.add_argument("--tree", help="use an already fetched AM tree (containing programs/) instead of fetching")
     b.add_argument("--hub-feed", help="use this AppImageHub feed.json file instead of fetching it")
     b.add_argument("--no-hub", action="store_true", help="AM only: do not merge AppImageHub")
-    b.add_argument("--report", help="write the apps whose source changed owner to this file")
+    b.add_argument("--report", help="write the source owner changes and the sanitized texts to this file")
     b.add_argument("--min-apps", type=int, default=MIN_APPS)
     args = parser.parse_args(argv)
     try:

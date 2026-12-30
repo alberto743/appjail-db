@@ -12,14 +12,14 @@ repository. appjail reads it, pinned to a commit, instead of fetching AM or AppI
 
 ## How it is made
 
-`python -m appjail_db build -o catalog.json` (standard library only, Python 3.12+):
+`PYTHONPATH=src python3 -m appjail_db build -o catalog.json` (standard library only, Python 3.12+):
 
 1. fetches `programs/x86_64-appimages` and `programs/x86_64/` of AM with a sparse, blobless, hardened `git` fetch;
 2. reads the list (`◆ name : description`) and each app's install script as plain text; a regex finds the first
    `SITE=` (and `SITE2=`, noted as repackager) and keeps only the first 100 characters of each description (see
    Licensing). Nothing from AM is ever executed or sourced;
 3. downloads AppImageHub's `https://appimage.github.io/feed.json` (https only, same-host redirects only, at most
-   16 MB) and merges it, without duplicates (see below). If the feed cannot be had the build fails and the catalog
+   16 MiB) and merges it, without duplicates (see below). If the feed cannot be had the build fails and the catalog
    stays as it is;
 4. validates the result with the same rules appjail applies, and refuses it if it has fewer than 5000 apps or
    shrinks by more than 10% against the committed one (an AM layout change must not publish a gutted catalog);
@@ -40,22 +40,21 @@ with "Copyright", "(c)" or "©"), as it says nothing about the app. This never s
 strips or drops is listed in the `--report` file and so in the commit message.
 
 Options: `--hub-feed FILE` (a feed already downloaded), `--no-hub` (AM only), `--report FILE` (apps whose source changed
-owner, texts that `sanitize.py` changed), `--tree DIR` (an already fetched AM tree), `--commit SHA` (a specific AM commit),
-`--min-apps N`.
+owner, texts that `sanitize.py` changed), `--tree DIR` (an already fetched AM tree), `--commit SHA` (a specific AM
+commit), `--min-apps N` (the minimum of step 4).
 
 `catalog.py` and `textsafe.py` are copies of appjail's modules of the same name; keep them in step with appjail when its
-format changes. `amsource.py`, `hubsource.py` and `merge.py` exist only here: appjail no longer reads AM, it asks the
-GitHub API for the latest commit of this repository and downloads `catalog.json` at that commit (`appjail index update`,
-or `--commit SHA`).
+format changes. The other modules exist only here: appjail no longer reads AM, it asks the GitHub API for the latest
+commit of this repository and downloads `catalog.json` at that commit (`appjail index update`, or `--commit SHA`).
 
 ## Weekly update
 
 `.github/workflows/update.yml` runs every Monday (and on demand) in two jobs. `test` is read-only and the only one that
 installs packages (pytest, ruff). `update` uses the standard library only, builds the catalog and, if it changed,
 commits and pushes it as `github-actions[bot]`; the write token is not stored by checkout and reaches only the push
-step. Apps whose source moved to a different owner are listed in the commit message, so a repointed app is visible in
-the history (appjail also shows such changes at `index update`); the subject names the AM commit and AppImageHub.
-Requirements:
+step. Apps whose source moved to a different owner are listed in the commit message, with the texts that `sanitize.py`
+changed, so a repointed app is visible in the history (appjail also shows such changes at `index update`); the subject
+names the AM commit and AppImageHub. Requirements:
 
 - Settings → Actions → General → Workflow permissions: *Read and write*.
 - `main` may be protected (and should be: enable two-factor authentication and restrict who can push), but the ruleset
@@ -67,6 +66,8 @@ Requirements:
 
     python3 -m pip install pytest ruff
     python3 -m pytest
+
+CI also checks the licensing with [REUSE](https://reuse.software) (`reuse lint`).
 
 ## Licensing
 
